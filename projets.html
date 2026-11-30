@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projets | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="projets.css">
+</head>
+<body class="projets-page">
+    <div class="bordureenhaut">
+        <!-- 01 — Navigation commune -->
+        <header class="menu">
+            <p class="Logo">AB.</p>
+
+            <nav aria-label="Navigation principale">
+                <ul class="LiquidGlass">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="projets.html" aria-current="page">Projets</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <p class="Numero">02 / 04</p>
+        </header>
+
+        <main>
+            <!-- 02 — Introduction : fond et Liquid Gel de l'accueil -->
+            <section class="partie1">
+                <div class="Cercle" aria-hidden="true"></div>
+                <p class="projets-eyebrow">PORTFOLIO PERSONNEL — RÉALISATIONS</p>
+                <h1 class="Titre">MES<br><span class="bizot">PROJETS.</span></h1>
+                <p class="projets-intro">De la théorie à la pratique : mes réalisations en informatique, électronique et systèmes connectés.</p>
+                <a class="projets-explorer" href="#realisations">Découvrir mes réalisations ↓</a>
+            </section>
+
+            <!-- 03 — Sélection de projets -->
+            <section class="projets-liste" id="realisations" aria-labelledby="titre-realisations">
+                <div class="sectionlabel">
+                    <span>02 — RÉALISATIONS</span>
+                    <span>PROJETS SÉLECTIONNÉS</span>
+                </div>
+                <h2 id="titre-realisations">De la théorie<br>à la pratique.</h2>
+
+                <!-- Projet personnel : une vraie image déjà présente dans le dépôt. -->
+                <article class="projet projet-principal">
+                    <div class="projet-visuel">
+                        <img src="image/code.png" alt="Code source du portfolio" loading="lazy">
+                    </div>
+                    <div class="projet-texte">
+                        <p class="projet-numero">01 / PROJET PERSONNEL</p>
+                        <h3>Un portfolio<br>fait maison.</h3>
+                        <p>Conception de mon site personnel pour présenter mon parcours et mes compétences. Ce projet me permet de pratiquer le développement web, la gestion de versions et la publication d'un site.</p>
+                        <ul class="projet-tags" aria-label="Technologies">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li>
+                        </ul>
+                        <details>
+                            <summary>En savoir plus</summary>
+                            <p>Le site utilise des pages reliées entre elles, un style graphique commun et une animation interactive en JavaScript. Le développement se fait sur une branche de test avant la publication sur GitHub Pages.</p>
+                            <a class="projet-lien" href="https://github.com/Arthurxk20/Arthurxk20.github.io" target="_blank" rel="noopener noreferrer">Voir le code sur GitHub ↗</a>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- Projet scolaire : illustration de principe, pas une photo du montage. -->
+                <article class="projet projet-alterne">
+                    <div class="projet-visuel visuel-schema">
+                        <svg viewBox="0 0 480 280" role="img" aria-labelledby="lumivolt-schema">
+                            <title id="lumivolt-schema">Schéma illustratif d'une chambre connectée avec volets et ventilateur</title>
+                            <g fill="none" stroke="#EAD9FA" stroke-width="2">
+                                <path d="M75 230V50H405V230Z" opacity=".6"/>
+                                <rect x="105" y="75" width="125" height="100" rx="4"/>
+                                <path d="M115 88H220 M115 102H220 M115 116H220 M115 130H220 M115 144H220 M115 158H220" opacity=".7"/>
+                                <circle cx="326" cy="125" r="48"/>
+                                <circle cx="326" cy="125" r="8" fill="#EAD9FA"/>
+                                <path d="M326 117C306 81 353 84 338 119 M334 129C374 126 349 168 329 138 M318 129C298 164 275 125 315 120"/>
+                                <path d="M168 175V208H326V173" stroke-dasharray="5 6" opacity=".65"/>
+                            </g>
+                            <g fill="#EAD9FA" font-family="monospace" font-size="12" text-anchor="middle">
+                                <text x="168" y="196">VOLETS</text><text x="326" y="190">VENTILATEUR</text>
+                                <text x="240" y="252">CHAMBRE CONNECTÉE</text>
+                            </g>
+                        </svg>
+                        <span class="visuel-legende">Illustration de principe</span>
+                    </div>
+                    <div class="projet-texte">
+                        <p class="projet-numero">02 / PROJET SCOLAIRE — BAC PRO CIEL</p>
+                        <h3>Lumivolt<br>Connect.</h3>
+                        <p>Projet de chambre connectée visant à automatiser des équipements du quotidien. Ma contribution porte sur les moteurs des volets et le ventilateur.</p>
+                        <ul class="projet-tags" aria-label="Domaines">
+                            <li>Électronique</li><li>Automatisation</li><li>Domotique</li>
+                        </ul>
+                        <details>
+                            <summary>En savoir plus</summary>
+                            <p>Le projet permet d'aborder le fonctionnement des actionneurs, leur intégration dans un système connecté et les vérifications nécessaires au bon fonctionnement du montage.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <article class="projet">
+                    <div class="projet-visuel visuel-schema">
+                        <svg viewBox="0 0 480 280" role="img" aria-labelledby="capteurs-schema">
+                            <title id="capteurs-schema">Schéma de principe d'un ESP32 relié à des capteurs</title>
+                            <g fill="#ffffff0b" stroke="#EAD9FA" stroke-width="1.5">
+                                <rect x="65" y="92" width="132" height="92" rx="10"/>
+                                <rect x="302" y="45" width="112" height="45" rx="7"/>
+                                <rect x="302" y="117" width="112" height="45" rx="7"/>
+                                <rect x="302" y="189" width="112" height="45" rx="7"/>
+                                <path d="M197 128H248V67H302 M197 140H302 M197 151H248V211H302" fill="none" stroke-dasharray="5 4"/>
+                            </g>
+                            <g fill="#EAD9FA" font-family="monospace" font-size="12" text-anchor="middle">
+                                <text x="131" y="135" font-size="18">ESP32</text><text x="131" y="156">ACQUISITION</text>
+                                <text x="358" y="72">TEMPÉRATURE</text><text x="358" y="144">HUMIDITÉ</text><text x="358" y="216">LUMINOSITÉ</text>
+                                <text x="240" y="260">MESURES · DONNÉES</text>
+                            </g>
+                        </svg>
+                        <span class="visuel-legende">Illustration de principe</span>
+                    </div>
+                    <div class="projet-texte">
+                        <p class="projet-numero">03 / TRAVAUX PRATIQUES — BAC PRO CIEL</p>
+                        <h3>Acquisition<br>de données.</h3>
+                        <p>Travaux pratiques sur les capteurs de température, d'humidité et de luminosité à l'aide d'un ESP32. L'objectif est de lire et d'analyser des mesures.</p>
+                        <ul class="projet-tags" aria-label="Technologies">
+                            <li>ESP32</li><li>Capteurs</li><li>I²C</li>
+                        </ul>
+                        <details>
+                            <summary>En savoir plus</summary>
+                            <p>Étude du bus I²C, programmation de l'acquisition et comparaison des mesures avec des instruments de référence pour étudier la précision des capteurs.</p>
+                        </details>
+                    </div>
+                </article>
+            </section>
+
+            <!-- 04 — Invitation à échanger -->
+            <section class="projets-suite">
+                <p class="projets-eyebrow">ET LA SUITE ?</p>
+                <h2>Continuons à<br>construire.</h2>
+                <a href="contact.html">Me contacter ↗</a>
+            </section>
+        </main>
+
+        <footer>
+            <span>© 2026 — Arthur Bizot</span>
+            <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
+        </footer>
+    </div>
+    <!-- Le même script anime la bulle sur toutes les pages. -->
+    <script src="script.js"></script>
+</body>
+</html>
