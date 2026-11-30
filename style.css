@@ -12,6 +12,7 @@ body {
     margin: 0;
     min-height: 100vh;
     padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
 
     color: rgb(255, 255, 255);
 }
@@ -32,7 +33,7 @@ H2 {
     border-bottom: 3px #2F1648 solid;
     border-left: 3px #2F1648 solid;
     min-height: 11vh;
-    background: rgba(47, 22, 72, 1);
+    background-color: rgb(30, 19, 45);
 }
 
 
@@ -171,7 +172,7 @@ nav li:not(:last-child)::after {
 
     position: relative;
     overflow: hidden;
-    min-height: 90vh;
+    min-height: 60vh;
     padding: 1em;
 }
 
@@ -179,15 +180,30 @@ nav li:not(:last-child)::after {
 /* Titre principal */
 
 .Titre {
-    color: rgba(102, 26, 202, 1); /* Opacité comprise entre 0 et 1 */
-    text-decoration: underline;
-    font-family: "Parisienne", cursive;
-    font-size: 5em;
-    text-align: center;
-    background-color: rgb(185, 116, 185);
-    margin-inline: 5em;
-}
+    color: rgb(255, 255, 255); /* Opacité comprise entre 0 et 1 */
+    font-family: "Arial", curive;
+    text-align: left;
+    font-size: 7em;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 850;
+    letter-spacing: -0.075em; /* Resserre les lettres */
+    line-height: 0.86;       /* Rapproche les lignes */
+    /* background-color: rgb(185, 116, 185); */ 
+    margin-inline: 1em;
 
+}
+ .bizot
+ {
+    color : rgb(229, 201, 255);
+    margin-inline: 1em;
+ }
+
+  .intro
+  {
+        font-size: clamp(15px, 3.8cqw, 24px);
+        font-weight: 500;
+        line-height: 1.35;
+  }
 
 /* Titre secondaire */
 
@@ -268,7 +284,7 @@ nav li:not(:last-child)::after {
 .partie2 {
     background-color: #F0EAF4; /* Blanc légèrement violet */
     color: #241830;            /* Texte violet sombre */
-    min-height: 60vh;
+    min-height: 55vh;
     padding: 5em 7%;
 }
 
