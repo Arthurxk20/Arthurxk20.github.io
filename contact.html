@@ -31,11 +31,11 @@
             <section class="partie1">
                 <div class="Cercle" aria-hidden="true"></div>
 
-                <p>PORTFOLIO PERSONNEL</p>
+                <p class="contact-eyebrow">PORTFOLIO PERSONNEL — CONTACT</p>
 
                 <h1 class="Titre">PARLONS<br><span class="bizot">ENSEMBLE.</span></h1>
 
-                <p>Une question, un projet ou une opportunité professionnelle ?<br>
+                <p class="contact-intro">Une question, un projet ou une opportunité professionnelle ?<br>
                     Je serais ravi d'échanger avec vous.</p>
             </section>
 
@@ -55,7 +55,7 @@
                     </div>
 
                     <!-- Formspree reçoit les champs nommés via POST et transmet le message. -->
-                    <form action="https://formspree.io/f/moedowda" method="POST">
+                    <form id="contact-form" action="https://formspree.io/f/moedowda" method="POST">
                         <div class="field-row">
                             <label for="nom">Nom et prénom
                                 <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
@@ -78,6 +78,7 @@
                         </label>
                         <button type="submit">Envoyer le message ↗</button>
                         <p class="notice">Les informations saisies sont transmises via Formspree pour permettre une réponse à votre demande. Évitez les informations sensibles.</p>
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
                     </form>
                 </div>
             </section>
@@ -89,6 +90,49 @@
             <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
         </footer>
     </div>
+    <!-- Animation Liquid Gel partagée avec la page d'accueil -->
     <script src="script.js"></script>
+
+    <!-- Envoi du formulaire sans quitter la page -->
+    <script>
+        const formulaire = document.getElementById("contact-form");
+        const statut = document.getElementById("form-status");
+        const bouton = formulaire.querySelector('button[type="submit"]');
+
+        formulaire.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            if (bouton.disabled) return;
+            bouton.disabled = true;
+            bouton.textContent = "Envoi en cours…";
+            statut.dataset.state = "pending";
+            statut.textContent = "Transmission du message…";
+
+            try {
+                const reponse = await fetch(formulaire.action, {
+                    method: "POST",
+                    body: new FormData(formulaire),
+                    headers: { "Accept": "application/json" }
+                });
+
+                if (reponse.ok) {
+                    formulaire.reset();
+                    statut.dataset.state = "success";
+                    statut.textContent = "Votre message a été transmis au service de contact. Merci !";
+                } else {
+                    statut.dataset.state = "error";
+                    statut.textContent = reponse.status === 404
+                        ? "Le formulaire de contact est momentanément indisponible."
+                        : "Le service n'a pas confirmé l'envoi. Veuillez réessayer ultérieurement.";
+                }
+            } catch (erreur) {
+                statut.dataset.state = "error";
+                statut.textContent = "Impossible de confirmer l'envoi. Vérifiez votre connexion avant de réessayer.";
+            } finally {
+                bouton.disabled = false;
+                bouton.textContent = "Envoyer le message ↗";
+            }
+        });
+    </script>
 </body>
 </html>
