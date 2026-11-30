@@ -1,16 +1,89 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8">
-    <title>Me Contacter</title>
-    <link rel="stylesheet" href="style contact.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Portfolio</title>
+    <link rel="stylesheet" href="contact.css">
 </head>
-
 <body>
 
-        <h1></h1> <br>
-    </a>
-</body>
+    <!-- 01 — Navigation -->
+    <header class="menu">
+        <a class="brand" href="index.html">AB.</a>
+        <nav class="LiquidGlass" aria-label="Navigation principale">
+            <a href="index.html">Accueil</a>
+            <i aria-hidden="true">•</i>
+            <a href="projets.html">Projets</a>
+            <i aria-hidden="true">•</i>
+            <a href="parcours.html">Parcours</a>
+            <i aria-hidden="true">•</i>
+            <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+        <div class="edition">PORTFOLIO<br>ÉDITION 2026</div>
+    </header>
 
-</html> >
+    <main>
+        <!-- 02 — Introduction -->
+        <section class="hero">
+            <div class="orbital" aria-hidden="true"></div>
+            <div class="eyebrow">
+                <span>PORTFOLIO PERSONNEL</span>
+                <span>04 / 04</span>
+            </div>
+            <h1>PARLONS<span>ENSEMBLE.</span></h1>
+            <p>Une question, un projet ou une opportunité professionnelle ?<br>
+                Je serais ravi d'échanger avec vous.</p>
+        </section>
+
+        <!-- 03 — Formulaire de contact -->
+        <section class="contact">
+            <div class="sectionlabel">
+                <span>04 — CONTACT</span>
+                <span>PRENDRE CONTACT</span>
+            </div>
+            <div class="contact-grid">
+                <div>
+                    <h2>Et si on<br>échangeait ?</h2>
+                    <p>Pour discuter de mon parcours, de mes réalisations ou d'une opportunité, vous pouvez utiliser ce formulaire.</p>
+                    <a class="github" href="https://github.com/Arthurxk20" target="_blank" rel="noopener">
+                        <span>Découvrir mon GitHub</span><span>↗</span>
+                    </a>
+                </div>
+
+                <!-- Formspree reçoit les champs nommés via POST et transmet le message. -->
+                <form action="https://formspree.io/f/moedow" method="POST">
+                    <div class="field-row">
+                        <label for="nom">Nom et prénom
+                            <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
+                        </label>
+                        <label for="email">Adresse e-mail
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="Votre e-mail" required>
+                        </label>
+                    </div>
+                    <label for="objet">Objet
+                        <select id="objet" name="objet" required>
+                            <option value="">Sélectionnez un sujet</option>
+                            <option>Opportunité professionnelle</option>
+                            <option>Projet ou collaboration</option>
+                            <option>Question sur le portfolio</option>
+                            <option>Autre</option>
+                        </select>
+                    </label>
+                    <label for="message">Votre message
+                        <textarea id="message" name="message" placeholder="Écrivez votre message ici…" required></textarea>
+                    </label>
+                    <button type="submit">Envoyer le message ↗</button>
+                    <p class="notice">Les informations saisies sont transmises via Formspree pour permettre une réponse à votre demande. Évitez les informations sensibles.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 04 — Pied de page -->
+    <footer>
+        <span>© 2026 — Arthur Bizot</span>
+        <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
+    </footer>
+</body>
+</html>
