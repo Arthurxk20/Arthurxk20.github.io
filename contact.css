@@ -1,132 +1,33 @@
-/* 01 — Base et navigation */
-* {
+/* ==================================================
+   PAGE CONTACT — STYLES SPÉCIFIQUES
+   Le menu, le dégradé et les anneaux utilisent style.css.
+   ================================================== */
+
+/* 01 — Introduction : le fond, les dimensions et la bulle sont définis
+   exclusivement dans style.css, comme sur index.html. */
+
+/* Les deux textes restent devant la bulle. */
+.contact-page .partie1 > :not(.Cercle) {
+    position: relative;
+}
+
+/* Le titre est plus long que celui de l'accueil : adaptation sur petits écrans.
+   Sur grand écran, on conserve la taille et les marges de .Titre et .bizot. */
+@media (max-width: 1250px) {
+    .contact-page .partie1 .Titre {
+        font-size: clamp(2rem, 8.75vw, 7rem);
+        margin-inline: clamp(0rem, 5vw, 7rem);
+    }
+
+    .contact-page .partie1 .bizot {
+        margin-inline: 0;
+        margin-left: clamp(0rem, 5vw, 7rem);
+    }
+}
+
+/* Le modèle de boîte du formulaire ne modifie pas le menu partagé. */
+.contact, .contact *, .contact-page footer {
     box-sizing: border-box;
-}
-
-body {
-    margin: 0;
-    background: #1d122e;
-    color: #f8f4ff;
-    font-family: Arial, Helvetica, sans-serif;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.menu {
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    display: grid;
-    grid-template-columns: 1fr auto 1fr; /* Centre le menu entre les colonnes latérales */
-    align-items: center;
-    gap: 10px;
-    padding: 15px 5%;
-    background: #21152c30;
-    backdrop-filter: blur(12px); /* Floute le contenu derrière le menu */
-}
-
-.brand {
-    font-size: 24px;
-    font-weight: 900;
-    letter-spacing: -2px;
-}
-
-.LiquidGlass {
-    display: flex;
-    align-items: center;
-    gap: 13px;
-    padding: 12px 19px;
-    background: linear-gradient(135deg,#ffffff26,#ffffff0b);
-    border: 1px solid #ffffff46;
-    border-radius: 60px;
-    box-shadow: inset 0 1px 2px #ffffff50,0 8px 24px #00000015;
-    backdrop-filter: blur(20px);
-    font-size: 13px;
-}
-
-.LiquidGlass a {
-    transition: color .2s, transform .2s;
-    white-space: nowrap;
-}
-
-.LiquidGlass a:hover {
-    color: #dfb6ff;
-    transform: scale(1.1);
-}
-
-.LiquidGlass a[aria-current="page"] {
-    color: #fff;
-    text-shadow: 0 0 12px #ddafff;
-    font-weight: 700;
-}
-
-.LiquidGlass i {
-    font-size: 8px;
-    color: #d3a6ef;
-}
-
-.edition {
-    text-align: right;
-    font: 10px monospace;
-    letter-spacing: 1px;
-    color: #ccb6e4;
-}
-
-/* 02 — Introduction violette */
-.hero {
-    position: relative;
-    overflow: hidden;
-    padding: clamp(2.5rem,5vw,5rem) 7% 3rem;
-    background: radial-gradient(ellipse at 85% 22%,#ad6bdc95,transparent 53%),radial-gradient(ellipse at 20% 90%,#6237b6,transparent 60%),linear-gradient(135deg,#2f1648,#503075 48%,#372050);
-}
-
-.orbital {
-    position: absolute;
-    width: clamp(15rem,32vw,30rem);
-    aspect-ratio: 1;
-    right: -5rem;
-    top: 2.8rem;
-    border: 1px solid #fff2;
-    border-radius: 50%;
-    box-shadow: 0 0 0 1.5rem #ffffff08,0 0 0 3rem #ffffff07,0 0 0 4.5rem #ffffff05;
-    pointer-events: none;
-}
-
-.eyebrow {
-    position: relative;
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    font: 11px monospace;
-    letter-spacing: 1.8px;
-    color: #e1caef;
-}
-
-h1 {
-    overflow-wrap: anywhere;
-    position: relative;
-    font-size: clamp(3rem,10vw,8rem);
-    line-height: .86;
-    font-weight: 850;
-    letter-spacing: -.075em;
-    margin: 2.7rem 0 1.6rem;
-}
-
-h1 span {
-    display: block;
-    margin-left: 13%;
-    color: #ead9fa;
-}
-
-.hero p {
-    position: relative;
-    max-width: 39rem;
-    color: #e5d4f1;
-    line-height: 1.6;
-    margin-bottom: 0;
 }
 
 /* 03 — Formulaire : contraste clair et disposition éditoriale */
@@ -154,7 +55,8 @@ h1 span {
     margin-top: 2rem;
 }
 
-h2 {
+.contact h2 {
+    color: #241830;
     font-size: clamp(2rem,4vw,3.8rem);
     letter-spacing: -.06em;
     line-height: 1;
@@ -167,6 +69,8 @@ h2 {
 }
 
 .github {
+    color: inherit;
+    text-decoration: none;
     display: flex;
     justify-content: space-between;
     border-top: 1px solid #d2c7da;
@@ -254,53 +158,198 @@ footer {
     font-size: .75rem;
 }
 
+/* 05 — Adaptation aux écrans étroits (contact uniquement) */
+@media (max-width: 1100px) {
+    .contact-page .menu {
+        padding-inline: 3%;
+    }
+
+    .contact-page .LiquidGlass {
+        gap: clamp(.5rem, 2vw, 2.5rem);
+        padding: .8rem 1rem;
+    }
+
+    .contact-page .LiquidGlass a {
+        font-size: clamp(.85rem, 2.2vw, 1.8rem);
+    }
+
+    .contact-page nav li:not(:last-child)::after {
+        margin-left: clamp(.4rem, 1vw, 2em);
+    }
+
+    .contact-page .Logo, .contact-page .Numero {
+        margin: 0;
+        font-size: 1.2em;
+    }
+}
+
 @media (max-width: 650px) {
     .contact-grid, .field-row {
         grid-template-columns: 1fr;
     }
 
-    .menu {
-        grid-template-columns: auto 1fr;
+    .contact-page .menu {
+        grid-template-columns: 1fr 1fr;
+        gap: .6rem;
     }
 
-    .edition {
-        display: none;
+    .contact-page .menu nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-width: 0;
     }
 
-    .LiquidGlass {
-        justify-self: end;
-        gap: 7px;
-        padding: 10px;
-        font-size: 11px;
+    .contact-page .Numero {
+        grid-column: 2;
+        grid-row: 1;
     }
 
-    .eyebrow, .sectionlabel {
+    .contact-page .LiquidGlass {
+        flex-wrap: wrap;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .contact-page .partie1 .Titre {
+        margin-inline: 0;
+    }
+
+    .sectionlabel {
         letter-spacing: .5px;
+        font-size: 10px;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    * {
+    .contact-page * {
         transition: none !important;
     }
 }
 
-@media (max-width: 380px) {
-    .menu {
-        grid-template-columns: 1fr;
-        justify-items: center;
-    }
 
-    .LiquidGlass {
-        justify-self: center;
-        max-width: 100%;
-        gap: 5px;
-        padding: 9px;
-        font-size: 10px;
-    }
+/* 06 — Finitions de la page Contact */
 
-    .eyebrow, .sectionlabel {
-        font-size: 10px;
+/* Conserve le titre décalé de la maquette sans couper les mots. */
+.contact-page .partie1 {
+    box-sizing: border-box;
+    min-height: 60vh;
+    padding: clamp(2rem, 5vw, 4rem) 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-page .partie1 .Titre {
+    font-size: clamp(2.2rem, 9.5vw, 7rem);
+    margin: .45em 0 .3em;
+    line-height: .86;
+}
+
+.contact-page .partie1 .bizot {
+    display: block;
+    margin: 0 0 0 10%;
+    color: #EAD9FA;
+}
+
+.contact-page .partie1 .Titre br {
+    display: none;
+}
+
+.contact-page .partie1 .contact-eyebrow {
+    font: .75rem monospace;
+    letter-spacing: .12em;
+    color: #E1CAEF;
+    margin: 0;
+}
+
+.contact-page .partie1 .contact-intro {
+    max-width: 35rem;
+    color: #E5D4F1;
+    line-height: 1.65;
+    margin: 0;
+}
+
+.contact-page .LiquidGlass a[aria-current="page"] {
+    color: #fff;
+    text-shadow: 0 0 12px #DDAFFF;
+}
+
+/* Le menu conserve sa place au-dessus des sections. */
+.contact-page .menu {
+    z-index: 20;
+}
+
+.contact-page .contact-grid > * {
+    min-width: 0;
+}
+
+.contact-page .contact button {
+    transition: transform .2s, box-shadow .2s;
+}
+
+.contact-page .contact button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 2px #ffffff50, 0 12px 28px #50307540;
+}
+
+.contact-page .contact button:disabled {
+    cursor: wait;
+    opacity: .7;
+}
+
+.contact-page .contact button:focus-visible,
+.contact-page a:focus-visible {
+    outline: 2px solid #AD6BDC;
+    outline-offset: 4px;
+}
+
+.contact-page .form-status:empty {
+    display: none;
+}
+
+.contact-page .form-status {
+    padding: .8rem 1rem;
+    border-left: 3px solid #79529a;
+    background: #e8d9f6;
+    color: #241830;
+    margin: 0;
+    font-size: .85rem;
+}
+
+.contact-page .form-status[data-state="error"] {
+    border-left-color: #9c345a;
+    background: #f7e5ed;
+}
+
+/* Ajuste le menu aux fenêtres intermédiaires sans modifier style.css. */
+@media (min-width: 651px) and (max-width: 1400px) {
+    .contact-page .menu { padding-inline: 3%; }
+    .contact-page .LiquidGlass {
+        gap: clamp(.5rem, 2vw, 2.5rem);
+        padding: .8rem 1.2rem;
+    }
+    .contact-page .LiquidGlass a {
+        font-size: clamp(.85rem, 2vw, 1.8rem);
+    }
+    .contact-page nav li:not(:last-child)::after {
+        margin-left: clamp(.4rem, 1vw, 2em);
+    }
+    .contact-page .Logo, .contact-page .Numero {
+        margin: 0;
     }
 }
 
+@media (max-width: 650px) {
+    .contact-page .partie1 {
+        min-height: 45vh;
+    }
+    .contact-page .partie1 .Titre {
+        font-size: clamp(1.7rem, 9.5vw, 3.8rem);
+    }
+    .contact-page .partie1 .bizot {
+        margin-left: 5%;
+    }
+    .contact-page footer {
+        flex-wrap: wrap;
+    }
+}
