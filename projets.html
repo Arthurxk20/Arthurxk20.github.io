@@ -43,13 +43,62 @@
                 </div>
                 <h2 id="titre-realisations">De la théorie<br>à la pratique.</h2>
 
-                <!-- Projet personnel : une vraie image déjà présente dans le dépôt. -->
+                <!-- Projet personnel : prototype de jeu de course sous Unity. -->
                 <article class="projet projet-principal">
+                    <div class="projet-visuel visuel-schema">
+                        <svg viewBox="0 0 480 280" role="img" aria-labelledby="f1-schema">
+                            <title id="f1-schema">Illustration stylisée d'une monoplace de Formule 1 vue du dessus</title>
+                            <g fill="none" stroke="#EAD9FA" opacity=".23">
+                                <path d="M25 35H455 M25 245H455 M45 140H435" stroke-dasharray="14 12"/>
+                                <circle cx="240" cy="140" r="115"/><circle cx="240" cy="140" r="97"/>
+                            </g>
+                            <g transform="translate(240 140) rotate(90)">
+                                <g fill="#241830" stroke="#DDB9FF" stroke-width="2">
+                                    <rect x="-72" y="-75" width="32" height="48" rx="8"/>
+                                    <rect x="40" y="-75" width="32" height="48" rx="8"/>
+                                    <rect x="-75" y="46" width="36" height="48" rx="8"/>
+                                    <rect x="39" y="46" width="36" height="48" rx="8"/>
+                                </g>
+                                <g fill="#9E6BC9" stroke="#EAD9FA" stroke-width="2">
+                                    <path d="M-65 -96H65V-78H15L20 -35L43 -5V43L24 72L20 95H-20L-24 72L-43 43V-5L-20 -35L-15 -78H-65Z"/>
+                                    <path d="M-57 96H57V111H-57Z"/>
+                                    <path d="M-42 -53H42 M-43 59H43" fill="none"/>
+                                    <ellipse cx="0" cy="10" rx="16" ry="27" fill="#241830"/>
+                                    <path d="M0 -77V-27 M0 40V78" stroke="#fff" opacity=".7"/>
+                                </g>
+                            </g>
+                            <g fill="#EAD9FA" font-family="monospace" font-size="12">
+                                <text x="20" y="22">UNITY / C#</text>
+                                <text x="460" y="263" text-anchor="end">RACING PROTOTYPE</text>
+                            </g>
+                        </svg>
+                        <span class="visuel-legende">Illustration de principe — pas une capture du jeu</span>
+                    </div>
+                    <div class="projet-texte">
+                        <p class="projet-numero">01 / PROJET PERSONNEL — EN DÉVELOPPEMENT</p>
+                        <h3>Mon jeu de<br>Formule 1.</h3>
+                        <p>Développement d'un prototype de jeu de course automobile en 3D sous Unity. Mon objectif est de comprendre le comportement d'une monoplace et de le traduire en mécanique de jeu, tout en construisant une interface de navigation.</p>
+                        <ul class="projet-tags" aria-label="Technologies">
+                            <li>Unity</li><li>C#</li><li>Physique 3D</li><li>Interface</li>
+                        </ul>
+                        <details>
+                            <summary>Découvrir les aspects techniques</summary>
+                            <p><strong>Conduite :</strong> gestion de la direction, de la propulsion arrière, du freinage et de la synchronisation visuelle des roues avec les WheelCollider d'Unity.</p>
+                            <p><strong>Physique :</strong> travail sur le centre de gravité et modèle simplifié d'appui aérodynamique dépendant de la vitesse, ainsi qu'animation du volant.</p>
+                            <p><strong>Motorisation :</strong> prototype distinct de régime moteur, de boîte automatique à sept rapports et d'estimation de la vitesse. Il reste à intégrer et à valider avec la physique de la voiture.</p>
+                            <p><strong>Interface :</strong> gestion des panneaux du menu principal, des options et des crédits, avec navigation entre scènes.</p>
+                            <p>Le jeu est encore un prototype : je poursuis l'apprentissage de la programmation et de la simulation automobile.</p>
+                        </details>
+                    </div>
+                </article>
+
+                <!-- Projet personnel : une vraie image déjà présente dans le dépôt. -->
+                <article class="projet">
                     <div class="projet-visuel">
                         <img src="image/code.png" alt="Code source du portfolio" loading="lazy">
                     </div>
                     <div class="projet-texte">
-                        <p class="projet-numero">01 / PROJET PERSONNEL</p>
+                        <p class="projet-numero">02 / PROJET PERSONNEL</p>
                         <h3>Un portfolio<br>fait maison.</h3>
                         <p>Conception de mon site personnel pour présenter mon parcours et mes compétences. Ce projet me permet de pratiquer le développement web, la gestion de versions et la publication d'un site.</p>
                         <ul class="projet-tags" aria-label="Technologies">
@@ -85,7 +134,7 @@
                         <span class="visuel-legende">Illustration de principe</span>
                     </div>
                     <div class="projet-texte">
-                        <p class="projet-numero">02 / PROJET SCOLAIRE — BAC PRO CIEL</p>
+                        <p class="projet-numero">03 / PROJET SCOLAIRE — BAC PRO CIEL</p>
                         <h3>Lumivolt<br>Connect.</h3>
                         <p>Projet de chambre connectée visant à automatiser des équipements du quotidien. Ma contribution porte sur les moteurs des volets et le ventilateur.</p>
                         <ul class="projet-tags" aria-label="Domaines">
@@ -118,7 +167,7 @@
                         <span class="visuel-legende">Illustration de principe</span>
                     </div>
                     <div class="projet-texte">
-                        <p class="projet-numero">03 / TRAVAUX PRATIQUES — BAC PRO CIEL</p>
+                        <p class="projet-numero">04 / TRAVAUX PRATIQUES — BAC PRO CIEL</p>
                         <h3>Acquisition<br>de données.</h3>
                         <p>Travaux pratiques sur les capteurs de température, d'humidité et de luminosité à l'aide d'un ESP32. L'objectif est de lire et d'analyser des mesures.</p>
                         <ul class="projet-tags" aria-label="Technologies">
