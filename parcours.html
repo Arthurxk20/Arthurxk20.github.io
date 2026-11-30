@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Parcours | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="parcours.css">
+</head>
+
+<body class="parcours-page">
+    <div class="bordureenhaut">
+        <!-- Navigation commune aux quatre pages -->
+        <header class="menu">
+            <p class="Logo">AB.</p>
+            <nav aria-label="Navigation principale">
+                <ul class="LiquidGlass">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="parcours.html" aria-current="page">Parcours</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="Numero">03 / 04</p>
+        </header>
+
+        <main>
+            <!-- Introduction : réutilisation du dégradé et du Liquid Gel -->
+            <section class="partie1">
+                <div class="Cercle" aria-hidden="true"></div>
+                <p class="parcours-label">PORTFOLIO PERSONNEL / PARCOURS</p>
+                <h1 class="Titre">MON<span class="bizot">PARCOURS.</span></h1>
+
+                <div class="parcours-intro">
+                    <strong>Apprendre.<br>Comprendre.<br>Évoluer.</strong>
+                    <p>Actuellement en terminale Bac Pro CIEL (Cybersécurité, Informatique et réseaux, Électronique), je développe mes compétences à travers ma formation et mes projets personnels.</p>
+                </div>
+
+                <!-- CV : ajouter la version publique du PDF dans documents/CV.pdf.
+                     Le bouton s'active lorsque le fichier est accessible. -->
+                <div class="cv-zone">
+                    <div>
+                        <strong>Curriculum vitae</strong>
+                        <small>DOCUMENT PDF</small>
+                    </div>
+                    <span class="parcours-bouton" id="cv-indisponible" aria-disabled="true">CV bientôt disponible</span>
+                    <a class="parcours-bouton" id="cv-lien" href="documents/CV.pdf" download hidden>
+                        Télécharger mon CV ↓
+                    </a>
+                </div>
+            </section>
+
+            <!-- 01 — Compétences : exemples concrets et domaines en apprentissage -->
+            <section class="parcours-section parcours-clair" aria-labelledby="titre-competences">
+                <div class="parcours-entete parcours-label">
+                    <span>01 — COMPÉTENCES</span>
+                    <span>EN DÉVELOPPEMENT</span>
+                </div>
+                <h2 id="titre-competences">Ce que<br>j'apprends.</h2>
+                <p>Les connaissances que je développe et mets en pratique au cours de ma formation.</p>
+
+                <div class="competences">
+                    <details>
+                        <summary>Programmation et développement web</summary>
+                        <p>Je conçois mon portfolio en HTML et CSS, j'expérimente JavaScript et j'apprends à organiser le code et à relier les différentes pages d'un site.</p>
+                        <p>J'utilise Git et GitHub pour enregistrer mes modifications, travailler sur une branche de développement et publier une version stable avec GitHub Pages.</p>
+                        <div class="parcours-tags">HTML · CSS · JAVASCRIPT · GIT</div>
+                    </details>
+
+                    <details>
+                        <summary>Réseaux informatiques</summary>
+                        <p>Ma formation me permet d'étudier l'adressage IP, le fonctionnement des communications réseau et la configuration des équipements. Je souhaite approfondir ces connaissances par la pratique.</p>
+                        <div class="parcours-tags">TCP/IP · ADRESSAGE · CONFIGURATION</div>
+                    </details>
+
+                    <details>
+                        <summary>Électronique et systèmes embarqués</summary>
+                        <p>En travaux pratiques, j'étudie l'acquisition de mesures à l'aide d'un ESP32 et de capteurs. Je découvre notamment le bus I²C et la comparaison de mesures avec des instruments de référence.</p>
+                        <p>Dans le projet scolaire Lumivolt Connect, je travaille également sur les actionneurs d'une chambre connectée, notamment les volets et le ventilateur.</p>
+                        <div class="parcours-tags">ESP32 · ARDUINO · CAPTEURS · I²C</div>
+                    </details>
+
+                    <details>
+                        <summary>Cybersécurité</summary>
+                        <p>J'apprends les principes de protection des systèmes informatiques et des réseaux. C'est un domaine de ma formation que je souhaite continuer à approfondir.</p>
+                        <div class="parcours-tags">SÉCURITÉ · SYSTÈMES · RÉSEAUX</div>
+                    </details>
+                </div>
+
+                <a class="parcours-lien" href="projets.html">Découvrir mes réalisations ↗</a>
+            </section>
+
+            <!-- 02 — Expériences : ne pas inventer d'entreprise, de date ou de mission. -->
+            <section class="parcours-section parcours-sombre" aria-labelledby="titre-experiences">
+                <div class="parcours-entete parcours-label">
+                    <span>02 — EXPÉRIENCES</span>
+                    <span>MON ÉVOLUTION</span>
+                </div>
+                <h2 id="titre-experiences">Apprendre<br>sur le terrain.</h2>
+
+                <article class="experience">
+                    <span class="parcours-tags">01</span>
+                    <div>
+                        <h3>Stages professionnels.</h3>
+                        <p>Les périodes de formation en milieu professionnel font partie de mon Bac Pro CIEL.</p>
+                        <p>Cette rubrique sera enrichie avec les entreprises, les périodes, les missions réalisées et les compétences acquises.</p>
+                        <!-- Ajouter ici les expériences réelles : entreprise, période, missions, outils. -->
+                    </div>
+                </article>
+
+                <article class="experience">
+                    <span class="parcours-tags">02</span>
+                    <div>
+                        <h3>Apprentissage en autonomie.</h3>
+                        <p>En dehors des cours, je développe mon portfolio et j'expérimente la création d'un prototype de jeu de course sous Unity. Ces projets me permettent de chercher des solutions, de tester mes idées et de progresser à mon rythme.</p>
+                        <a class="parcours-bouton" href="projets.html">Voir mes projets ↗</a>
+                    </div>
+                </article>
+            </section>
+
+            <!-- 03 — Motivations et poursuite d'études -->
+            <section class="parcours-section parcours-clair" aria-labelledby="titre-ambitions">
+                <div class="parcours-entete parcours-label">
+                    <span>03 — AMBITIONS</span>
+                    <span>MON AVENIR</span>
+                </div>
+                <h2 id="titre-ambitions">Et demain ?</h2>
+
+                <div class="ambitions">
+                    <div class="ambition-visuel">
+                        <span class="parcours-label" style="color: #F8F4FF;">OBJECTIF / POST-BAC</span>
+                        <strong>BUT<br>Informatique.</strong>
+                        <span class="parcours-label" style="color: #F8F4FF;">LA PROCHAINE ÉTAPE</span>
+                    </div>
+                    <div>
+                        <h3>Continuer à évoluer.</h3>
+                        <p>Je souhaite poursuivre mes études en BUT Informatique pour approfondir mes connaissances en programmation et en informatique. J'aimerais développer des projets plus complets, mieux comprendre le fonctionnement des systèmes et gagner en autonomie.</p>
+                        <p>Mon objectif est de construire progressivement un parcours technique solide, en reliant les connaissances théoriques à des réalisations concrètes.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 04 — Contact : dernière partie de la page -->
+        <footer>
+            <div class="parcours-label">04 — CONTACT</div>
+            <h2>Et si on<br>échangeait ?</h2>
+            <a class="parcours-bouton" href="contact.html">Me contacter ↗</a>
+            <small>© 2026 — Arthur Bizot · PORTFOLIO PERSONNEL</small>
+        </footer>
+    </div>
+
+    <!-- Même animation de bulle que sur les autres pages -->
+    <script src="script.js"></script>
+
+    <!-- Évite un lien de téléchargement cassé tant que le CV n'est pas ajouté.
+         Sur GitHub Pages ou un serveur local, le bouton s'active automatiquement
+         dès que documents/CV.pdf est accessible. -->
+    <script>
+        (() => {
+            const lien = document.getElementById("cv-lien");
+            const indisponible = document.getElementById("cv-indisponible");
+
+            fetch(lien.href, { method: "HEAD" })
+                .then(reponse => {
+                    if (reponse.ok) {
+                        lien.hidden = false;
+                        indisponible.hidden = true;
+                    }
+                })
+                .catch(() => {
+                    // Conserve l'indication si le fichier n'est pas accessible.
+                });
+        })();
+    </script>
+</body>
+</html>
