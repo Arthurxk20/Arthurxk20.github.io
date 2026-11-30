@@ -4,86 +4,93 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Contact | Portfolio</title>
+    <!-- Styles communs : même menu et même bulle que sur l’accueil. -->
+    <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="contact.css">
 </head>
-<body>
+<body class="contact-page">
+    <div class="bordureenhaut">
 
-    <!-- 01 — Navigation -->
-    <header class="menu">
-        <a class="brand" href="index.html">AB.</a>
-        <nav class="LiquidGlass" aria-label="Navigation principale">
-            <a href="index.html">Accueil</a>
-            <i aria-hidden="true">•</i>
-            <a href="projets.html">Projets</a>
-            <i aria-hidden="true">•</i>
-            <a href="parcours.html">Parcours</a>
-            <i aria-hidden="true">•</i>
-            <a href="contact.html" aria-current="page">Contact</a>
-        </nav>
-        <div class="edition">PORTFOLIO<br>ÉDITION 2026</div>
-    </header>
+        <!-- 01 — Navigation -->
+        <header class="menu">
+            <p class="Logo">AB.</p>
 
-    <main>
-        <!-- 02 — Introduction -->
-        <section class="hero">
-            <div class="orbital" aria-hidden="true"></div>
-            <div class="eyebrow">
-                <span>PORTFOLIO PERSONNEL</span>
-                <span>04 / 04</span>
-            </div>
-            <h1>PARLONS<span>ENSEMBLE.</span></h1>
-            <p>Une question, un projet ou une opportunité professionnelle ?<br>
-                Je serais ravi d'échanger avec vous.</p>
-        </section>
+            <nav aria-label="Navigation principale">
+                <ul class="LiquidGlass">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+            </nav>
 
-        <!-- 03 — Formulaire de contact -->
-        <section class="contact">
-            <div class="sectionlabel">
-                <span>04 — CONTACT</span>
-                <span>PRENDRE CONTACT</span>
-            </div>
-            <div class="contact-grid">
-                <div>
-                    <h2>Et si on<br>échangeait ?</h2>
-                    <p>Pour discuter de mon parcours, de mes réalisations ou d'une opportunité, vous pouvez utiliser ce formulaire.</p>
-                    <a class="github" href="https://github.com/Arthurxk20" target="_blank" rel="noopener">
-                        <span>Découvrir mon GitHub</span><span>↗</span>
-                    </a>
+            <p class="Numero">04 / 04</p>
+        </header>
+
+        <main>
+            <!-- 02 — Introduction -->
+            <section class="partie1 hero">
+                <div class="Cercle" aria-hidden="true"></div>
+                <div class="eyebrow">
+                    <span>PORTFOLIO PERSONNEL</span>
+                    <span>04 / 04</span>
                 </div>
+                <h1 class="Titre">PARLONS<span class="bizot">ENSEMBLE.</span></h1>
+                <p>Une question, un projet ou une opportunité professionnelle ?<br>
+                    Je serais ravi d'échanger avec vous.</p>
+            </section>
 
-                <!-- Formspree reçoit les champs nommés via POST et transmet le message. -->
-                <form action="https://formspree.io/f/moedow" method="POST">
-                    <div class="field-row">
-                        <label for="nom">Nom et prénom
-                            <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
-                        </label>
-                        <label for="email">Adresse e-mail
-                            <input id="email" name="email" type="email" autocomplete="email" placeholder="Votre e-mail" required>
-                        </label>
+            <!-- 03 — Formulaire de contact -->
+            <section class="contact">
+                <div class="sectionlabel">
+                    <span>04 — CONTACT</span>
+                    <span>PRENDRE CONTACT</span>
+                </div>
+                <div class="contact-grid">
+                    <div>
+                        <h2>Et si on<br>échangeait ?</h2>
+                        <p>Pour discuter de mon parcours, de mes réalisations ou d'une opportunité, vous pouvez utiliser ce formulaire.</p>
+                        <a class="github" href="https://github.com/Arthurxk20" target="_blank" rel="noopener">
+                            <span>Découvrir mon GitHub</span><span>↗</span>
+                        </a>
                     </div>
-                    <label for="objet">Objet
-                        <select id="objet" name="objet" required>
-                            <option value="">Sélectionnez un sujet</option>
-                            <option>Opportunité professionnelle</option>
-                            <option>Projet ou collaboration</option>
-                            <option>Question sur le portfolio</option>
-                            <option>Autre</option>
-                        </select>
-                    </label>
-                    <label for="message">Votre message
-                        <textarea id="message" name="message" placeholder="Écrivez votre message ici…" required></textarea>
-                    </label>
-                    <button type="submit">Envoyer le message ↗</button>
-                    <p class="notice">Les informations saisies sont transmises via Formspree pour permettre une réponse à votre demande. Évitez les informations sensibles.</p>
-                </form>
-            </div>
-        </section>
-    </main>
 
-    <!-- 04 — Pied de page -->
-    <footer>
-        <span>© 2026 — Arthur Bizot</span>
-        <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
-    </footer>
+                    <!-- Formspree reçoit les champs nommés via POST et transmet le message. -->
+                    <form action="https://formspree.io/f/moedowda" method="POST">
+                        <div class="field-row">
+                            <label for="nom">Nom et prénom
+                                <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required>
+                            </label>
+                            <label for="email">Adresse e-mail
+                                <input id="email" name="email" type="email" autocomplete="email" placeholder="Votre e-mail" required>
+                            </label>
+                        </div>
+                        <label for="objet">Objet
+                            <select id="objet" name="objet" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option>Opportunité professionnelle</option>
+                                <option>Projet ou collaboration</option>
+                                <option>Question sur le portfolio</option>
+                                <option>Autre</option>
+                            </select>
+                        </label>
+                        <label for="message">Votre message
+                            <textarea id="message" name="message" placeholder="Écrivez votre message ici…" required></textarea>
+                        </label>
+                        <button type="submit">Envoyer le message ↗</button>
+                        <p class="notice">Les informations saisies sont transmises via Formspree pour permettre une réponse à votre demande. Évitez les informations sensibles.</p>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <!-- 04 — Pied de page -->
+        <footer>
+            <span>© 2026 — Arthur Bizot</span>
+            <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
+        </footer>
+    </div>
+    <!-- Réutilise la physique Liquid Gel de la page d’accueil. -->
+    <script src="script.js"></script>
 </body>
 </html>
