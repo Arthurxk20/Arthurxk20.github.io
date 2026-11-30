@@ -225,3 +225,131 @@ footer {
         transition: none !important;
     }
 }
+
+
+/* 06 — Finitions de la page Contact */
+
+/* Conserve le titre décalé de la maquette sans couper les mots. */
+.contact-page .partie1 {
+    box-sizing: border-box;
+    min-height: 60vh;
+    padding: clamp(2rem, 5vw, 4rem) 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-page .partie1 .Titre {
+    font-size: clamp(2.2rem, 9.5vw, 7rem);
+    margin: .45em 0 .3em;
+    line-height: .86;
+}
+
+.contact-page .partie1 .bizot {
+    display: block;
+    margin: 0 0 0 10%;
+    color: #EAD9FA;
+}
+
+.contact-page .partie1 .Titre br {
+    display: none;
+}
+
+.contact-page .partie1 .contact-eyebrow {
+    font: .75rem monospace;
+    letter-spacing: .12em;
+    color: #E1CAEF;
+    margin: 0;
+}
+
+.contact-page .partie1 .contact-intro {
+    max-width: 35rem;
+    color: #E5D4F1;
+    line-height: 1.65;
+    margin: 0;
+}
+
+.contact-page .LiquidGlass a[aria-current="page"] {
+    color: #fff;
+    text-shadow: 0 0 12px #DDAFFF;
+}
+
+/* Le menu conserve sa place au-dessus des sections. */
+.contact-page .menu {
+    z-index: 20;
+}
+
+.contact-page .contact-grid > * {
+    min-width: 0;
+}
+
+.contact-page .contact button {
+    transition: transform .2s, box-shadow .2s;
+}
+
+.contact-page .contact button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 2px #ffffff50, 0 12px 28px #50307540;
+}
+
+.contact-page .contact button:disabled {
+    cursor: wait;
+    opacity: .7;
+}
+
+.contact-page .contact button:focus-visible,
+.contact-page a:focus-visible {
+    outline: 2px solid #AD6BDC;
+    outline-offset: 4px;
+}
+
+.contact-page .form-status:empty {
+    display: none;
+}
+
+.contact-page .form-status {
+    padding: .8rem 1rem;
+    border-left: 3px solid #79529a;
+    background: #e8d9f6;
+    color: #241830;
+    margin: 0;
+    font-size: .85rem;
+}
+
+.contact-page .form-status[data-state="error"] {
+    border-left-color: #9c345a;
+    background: #f7e5ed;
+}
+
+/* Ajuste le menu aux fenêtres intermédiaires sans modifier style.css. */
+@media (min-width: 651px) and (max-width: 1400px) {
+    .contact-page .menu { padding-inline: 3%; }
+    .contact-page .LiquidGlass {
+        gap: clamp(.5rem, 2vw, 2.5rem);
+        padding: .8rem 1.2rem;
+    }
+    .contact-page .LiquidGlass a {
+        font-size: clamp(.85rem, 2vw, 1.8rem);
+    }
+    .contact-page nav li:not(:last-child)::after {
+        margin-left: clamp(.4rem, 1vw, 2em);
+    }
+    .contact-page .Logo, .contact-page .Numero {
+        margin: 0;
+    }
+}
+
+@media (max-width: 650px) {
+    .contact-page .partie1 {
+        min-height: 45vh;
+    }
+    .contact-page .partie1 .Titre {
+        font-size: clamp(1.7rem, 9.5vw, 3.8rem);
+    }
+    .contact-page .partie1 .bizot {
+        margin-left: 5%;
+    }
+    .contact-page footer {
+        flex-wrap: wrap;
+    }
+}
