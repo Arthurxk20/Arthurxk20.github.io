@@ -3,38 +3,26 @@
    Le menu, le dégradé et les anneaux utilisent style.css.
    ================================================== */
 
-/* 01 — Introduction : même base que la page d'accueil */
-.hero > :not(.Cercle) {
-    position: relative; /* Le texte reste devant les anneaux. */
+/* 01 — Introduction : le fond, les dimensions et la bulle sont définis
+   exclusivement dans style.css, comme sur index.html. */
+
+/* Les deux textes restent devant la bulle. */
+.contact-page .partie1 > :not(.Cercle) {
+    position: relative;
 }
 
-.hero .eyebrow {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    font: 11px monospace;
-    letter-spacing: 1.8px;
-    color: #e1caef;
-}
+/* Le titre est plus long que celui de l'accueil : adaptation sur petits écrans.
+   Sur grand écran, on conserve la taille et les marges de .Titre et .bizot. */
+@media (max-width: 1250px) {
+    .contact-page .partie1 .Titre {
+        font-size: clamp(2rem, 8.75vw, 7rem);
+        margin-inline: clamp(0rem, 5vw, 7rem);
+    }
 
-/* Le titre de contact est plus long que le nom de l'accueil. */
-.hero .Titre {
-    font-size: clamp(2.4rem, 8.75vw, 7rem);
-    margin-inline: clamp(0rem, 8vw, 7rem);
-    overflow-wrap: anywhere;
-}
-
-.hero .bizot {
-    display: block;
-    margin-inline: 0;
-    margin-left: clamp(0rem, 8vw, 7rem);
-}
-
-.hero > p {
-    max-width: 39rem;
-    color: #e5d4f1;
-    line-height: 1.6;
-    margin-bottom: 0;
+    .contact-page .partie1 .bizot {
+        margin-inline: 0;
+        margin-left: clamp(0rem, 5vw, 7rem);
+    }
 }
 
 /* Le modèle de boîte du formulaire ne modifie pas le menu partagé. */
@@ -222,11 +210,11 @@ footer {
         box-sizing: border-box;
     }
 
-    .hero .Titre {
+    .contact-page .partie1 .Titre {
         margin-inline: 0;
     }
 
-    .hero .eyebrow, .sectionlabel {
+    .sectionlabel {
         letter-spacing: .5px;
         font-size: 10px;
     }
