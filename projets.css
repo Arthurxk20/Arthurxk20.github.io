@@ -1,0 +1,321 @@
+/* ==================================================
+   PAGE PROJETS — STYLES SPÉCIFIQUES
+   Le menu, le dégradé et les anneaux viennent de style.css.
+   ================================================== */
+
+/* 01 — Introduction, dans le même style que Contact */
+.projets-page .partie1 {
+    box-sizing: border-box;
+    min-height: 60vh;
+    padding: clamp(2rem, 5vw, 4rem) 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.projets-page .partie1 > :not(.Cercle) {
+    position: relative; /* Le contenu reste devant les anneaux. */
+}
+
+.projets-page .partie1 .Titre {
+    font-size: clamp(2.2rem, 9.5vw, 7rem);
+    margin: .45em 0 .3em;
+    line-height: .86;
+}
+
+.projets-page .partie1 .bizot {
+    display: block;
+    margin: 0 0 0 10%;
+    color: #EAD9FA;
+}
+
+.projets-page .Titre br {
+    display: none;
+}
+
+.projets-page .projets-eyebrow {
+    font: .75rem monospace;
+    letter-spacing: .12em;
+    color: #E1CAEF;
+    margin: 0;
+}
+
+.projets-page .projets-intro {
+    max-width: 35rem;
+    color: #E5D4F1;
+    line-height: 1.65;
+    margin: 0;
+}
+
+.projets-explorer {
+    align-self: flex-start;
+    color: #F8F4FF;
+    text-decoration: none;
+    border: 1px solid #ffffff60;
+    border-radius: 3rem;
+    padding: .8rem 1.2rem;
+    margin-top: 1.5rem;
+    transition: background .2s;
+}
+
+.projets-explorer:hover {
+    background: #ffffff20;
+}
+
+.projets-page .menu {
+    z-index: 20;
+}
+
+.projets-page .LiquidGlass a[aria-current="page"] {
+    color: #fff;
+    text-shadow: 0 0 12px #DDAFFF;
+}
+
+/* 02 — Présentation éditoriale des projets */
+.projets-page .projets-liste {
+    background: #F0EAF4;
+    color: #241830;
+    padding: clamp(2rem,5vw,4rem) 7%;
+    scroll-margin-top: 10rem;
+}
+
+.projets-page .sectionlabel {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font: .7rem monospace;
+    letter-spacing: .12em;
+    color: #66596E;
+    border-bottom: 1px solid #a99bb5;
+    padding-bottom: .8rem;
+}
+
+.projets-page .projets-liste h2,
+.projets-page .projets-suite h2 {
+    font-size: clamp(2.4rem,5vw,4.5rem);
+    line-height: 1;
+    letter-spacing: -.06em;
+    margin: 2rem 0;
+}
+
+.projets-page .projets-liste h2 {
+    color: #241830;
+}
+
+.projets-page .projet {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: clamp(1.5rem,5vw,4rem);
+    border-top: 1px solid #d2c7da;
+    padding: clamp(1.5rem,4vw,3rem) 0;
+}
+
+.projets-page .projet-principal {
+    border-top: 0;
+    padding-top: 0;
+}
+
+.projets-page .projet-alterne {
+    grid-template-columns: 1fr 1.2fr;
+}
+
+.projets-page .projet-alterne .projet-visuel {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.projets-page .projet-alterne .projet-texte {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.projets-page .projet-visuel {
+    position: relative;
+    min-width: 0;
+    background: radial-gradient(ellipse at top right,#ad6bdc90,transparent 65%),
+                linear-gradient(135deg,#2f1648,#503075);
+    border-radius: .5rem;
+    overflow: hidden;
+    display: grid;
+    place-items: center;
+    min-height: 15rem;
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+
+.projets-page .projet-visuel img {
+    display: block;
+    width: 100%;
+    max-height: 24rem;
+    object-fit: contain;
+    border-radius: .4rem;
+    box-shadow: 0 12px 30px #1d122e60;
+}
+
+.projets-page .projet-visuel svg {
+    display: block;
+    width: 100%;
+    max-width: 34rem;
+    height: auto;
+}
+
+.projets-page .visuel-legende {
+    color: #EAD9FA;
+    font: .65rem monospace;
+    opacity: .8;
+    justify-self: end;
+}
+
+.projets-page .projet-texte {
+    min-width: 0;
+}
+
+.projets-page .projet-numero {
+    font: .7rem monospace;
+    letter-spacing: .08em;
+    color: #79529a;
+    margin: 0;
+}
+
+.projets-page .projet h3 {
+    font-size: clamp(1.9rem,3.8vw,3.1rem);
+    line-height: 1;
+    letter-spacing: -.05em;
+    margin: .7rem 0 1rem;
+}
+
+.projets-page .projet-texte > p:not(.projet-numero),
+.projets-page .projet details p {
+    color: #66596E;
+    line-height: 1.65;
+}
+
+.projets-page .projet-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    padding: 0;
+    margin: 1.3rem 0;
+    list-style: none;
+}
+
+.projets-page .projet-tags li {
+    font: .72rem monospace;
+    color: #503075;
+    border: 1px solid #c9b9d5;
+    border-radius: 2rem;
+    padding: .4rem .7rem;
+}
+
+.projets-page .projet details {
+    border-top: 1px solid #d2c7da;
+    padding-top: .9rem;
+}
+
+.projets-page .projet summary {
+    color: #503075;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.projets-page .projet-lien {
+    display: inline-block;
+    color: #503075;
+    text-underline-offset: .3em;
+}
+
+/* 03 — Dernière section et pied de page */
+.projets-page .projets-suite {
+    padding: 3rem 7%;
+    background: linear-gradient(120deg,#4d266d,#76539e);
+}
+
+.projets-page .projets-suite a {
+    color: #fff;
+    text-underline-offset: .3em;
+}
+
+.projets-page footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.6rem 7%;
+    background: #2c1a40;
+    color: #d6c6e4;
+    font-size: .75rem;
+}
+
+.projets-page a:focus-visible,
+.projets-page summary:focus-visible {
+    outline: 2px solid #AD6BDC;
+    outline-offset: 4px;
+}
+
+/* 04 — Adaptation aux fenêtres intermédiaires et mobiles */
+@media (max-width: 1400px) {
+    .projets-page .menu { padding-inline: 3%; }
+    .projets-page .LiquidGlass {
+        gap: clamp(.5rem, 2vw, 2.5rem);
+        padding: .8rem 1.2rem;
+    }
+    .projets-page .LiquidGlass a {
+        font-size: clamp(.85rem, 2vw, 1.8rem);
+    }
+    .projets-page nav li:not(:last-child)::after {
+        margin-left: clamp(.4rem, 1vw, 2em);
+    }
+    .projets-page .Logo, .projets-page .Numero {
+        margin: 0;
+    }
+}
+
+@media (max-width: 760px) {
+    .projets-page .projet, .projets-page .projet-alterne {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .projets-page .projet-alterne .projet-visuel,
+    .projets-page .projet-alterne .projet-texte {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 650px) {
+    .projets-page .menu {
+        grid-template-columns: 1fr 1fr;
+        gap: .6rem;
+    }
+    .projets-page .menu nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        min-width: 0;
+    }
+    .projets-page .Numero {
+        grid-column: 2;
+        grid-row: 1;
+    }
+    .projets-page .Logo, .projets-page .Numero {
+        font-size: 1.2em;
+    }
+    .projets-page .LiquidGlass {
+        flex-wrap: wrap;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+    .projets-page .partie1 {
+        min-height: 45vh;
+    }
+    .projets-page .partie1 .Titre {
+        font-size: clamp(2rem, 9.5vw, 3.8rem);
+    }
+    .projets-page .partie1 .bizot { margin-left: 5%; }
+    .projets-page .sectionlabel { letter-spacing: .04em; }
+    .projets-page .projet-visuel { min-height: 0; padding: 1rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .projets-page * { transition: none !important; }
+}
