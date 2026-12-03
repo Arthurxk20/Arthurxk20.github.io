@@ -45,10 +45,29 @@
                 </div>
 
                 <figure class="accueil-visuel">
-                    <!-- Illustration générée pour l'accueil : elle évoque plusieurs domaines, sans prétendre montrer des réalisations réelles. -->
-                    <img src="image/illustration-accueil.png" alt="Illustration d'un espace de travail mêlant développement sur ordinateur, fibre optique, matériel réseau, électronique embarquée et jeu de course.">
-                    <figcaption>Illustration générée — aperçu de mes domaines d'intérêt</figcaption>
-                    <span class="accueil-index-visuel" aria-hidden="true">01 / 03</span>
+                    <!-- Les images générées illustrent des domaines d'intérêt ; elles ne montrent pas des réalisations réelles. -->
+                    <div class="accueil-carrousel" id="accueil-carrousel" role="region" aria-roledescription="carrousel" aria-label="Illustrations de mes domaines d'intérêt">
+                        <div class="accueil-carrousel-images">
+                            <img class="accueil-slide is-active" src="image/illustration-course.jpg" alt="Illustration générée d'une voiture de course sur un circuit, en référence à mon prototype Unity." aria-hidden="false" fetchpriority="high">
+                            <img class="accueil-slide" src="image/illustration-reseau.jpg" alt="Illustration générée d'équipements réseau et de câbles dans une salle informatique." aria-hidden="true" loading="lazy">
+                            <img class="accueil-slide" src="image/illustration-electronique.jpg" alt="Illustration générée d'une carte électronique reliée à plusieurs capteurs." aria-hidden="true" loading="lazy">
+                        </div>
+                        <!-- Commandes accessibles pour parcourir, choisir ou mettre en pause les images. -->
+                        <div class="accueil-carrousel-controles">
+                            <div class="accueil-carrousel-navigation">
+                                <button class="accueil-fleche-carrousel" type="button" data-direction="precedente" aria-label="Illustration précédente">←</button>
+                                <span class="accueil-compteur">01 / 03</span>
+                                <button class="accueil-fleche-carrousel" type="button" data-direction="suivante" aria-label="Illustration suivante">→</button>
+                            </div>
+                            <div class="accueil-points" aria-label="Choisir une illustration">
+                                <button class="accueil-point is-active" type="button" data-index="0" aria-label="Afficher l'illustration 1" aria-current="true"></button>
+                                <button class="accueil-point" type="button" data-index="1" aria-label="Afficher l'illustration 2"></button>
+                                <button class="accueil-point" type="button" data-index="2" aria-label="Afficher l'illustration 3"></button>
+                            </div>
+                            <button class="accueil-pause" type="button" aria-label="Mettre en pause le défilement">Pause</button>
+                        </div>
+                    </div>
+                    <figcaption>Illustrations générées — jeu vidéo, réseaux et électronique</figcaption>
                 </figure>
             </section>
 
@@ -104,5 +123,7 @@
 
     <!-- Animation décorative déjà utilisée sur les autres pages. -->
     <script src="script.js"></script>
+    <!-- Contrôle du carrousel illustratif de la page d’accueil. -->
+    <script src="accueil.js"></script>
 </body>
 </html>

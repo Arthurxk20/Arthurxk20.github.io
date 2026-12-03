@@ -412,3 +412,139 @@
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* Contraste renforcé sur la section claire et repères discrets sous les titres. */
+.accueil-projets h2 {
+    color: #241830;
+}
+
+.accueil-hero h1::after,
+.accueil-entete-section h2::after,
+.accueil-suite h2::after,
+.accueil-footer h2::after {
+    display: block;
+    width: clamp(3.2rem, 8vw, 5.2rem);
+    height: 3px;
+    margin-top: 1.15rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #d8b6f0, rgba(216, 182, 240, 0.18));
+    content: "";
+}
+
+.accueil-entete-section h2::after {
+    background: linear-gradient(90deg, #684784, rgba(104, 71, 132, 0.18));
+}
+
+/* Le carrousel garde une taille stable pendant le changement d'image. */
+.accueil-carrousel-images {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 3 / 2;
+    border-radius: 0.9rem;
+    background: #241830;
+}
+
+.accueil-carrousel .accueil-slide {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+    border-radius: 0;
+    object-fit: cover;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.015);
+    transition: opacity 450ms ease, transform 700ms ease, visibility 450ms;
+}
+
+.accueil-carrousel .accueil-slide.is-active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+.accueil-carrousel-controles {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0.2rem 0.1rem;
+}
+
+.accueil-carrousel-navigation,
+.accueil-points {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.accueil-fleche-carrousel,
+.accueil-pause {
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.accueil-fleche-carrousel:hover,
+.accueil-pause:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.accueil-compteur {
+    min-width: 3.8rem;
+    color: #f5ecfb;
+    font-size: 0.76rem;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.accueil-point {
+    width: 0.65rem;
+    height: 0.65rem;
+    padding: 0;
+    border: 1px solid #e8d8f4;
+    border-radius: 999px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.accueil-point.is-active {
+    width: 1.35rem;
+    background: #e8d8f4;
+}
+
+.accueil-fleche-carrousel:focus-visible,
+.accueil-pause:focus-visible,
+.accueil-point:focus-visible {
+    outline: 3px solid #f3e7ff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .accueil-carrousel-controles {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .accueil-points {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Les visiteurs qui préfèrent limiter les animations gardent les commandes manuelles. */
+@media (prefers-reduced-motion: reduce) {
+    .accueil-carrousel .accueil-slide {
+        transition: none;
+    }
+}
