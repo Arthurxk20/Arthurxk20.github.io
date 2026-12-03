@@ -46,7 +46,7 @@
 
     // Le défilement automatique est désactivé si l'utilisateur préfère moins d'animations.
     function lancerDefilement() {
-        if (pauseManuelle || mouvementReduit.matches || document.hidden || minuterie) return;
+        if (pauseManuelle || mouvementReduit.matches || document.hidden || minuterie || carrousel.matches(":hover") || carrousel.contains(document.activeElement)) return;
         minuterie = window.setInterval(() => afficherImage(indexActif + 1), 6000);
     }
 
