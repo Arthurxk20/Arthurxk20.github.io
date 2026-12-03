@@ -1,147 +1,129 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
+    <meta name="description" content="Portfolio d'Arthur Bizot, étudiant en terminale Bac Pro CIEL. Projets en développement, réseaux et électronique.">
     <title>Arthur Bizot | Portfolio</title>
 
-    <!-- Feuille de style CSS -->
+    <!-- Le style commun conserve la navigation et l'identité visuelle du portfolio. -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Importation de la police Parisienne -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    
-    
+    <!-- Les règles ci-dessous concernent uniquement la page d'accueil. -->
+    <link rel="stylesheet" href="accueil.css">
 </head>
+<body class="accueil-page">
+    <div class="bordureenhaut">
+        <!-- Navigation commune aux quatre pages du portfolio. -->
+        <header class="menu">
+            <p class="Logo">AB.</p>
+            <nav aria-label="Navigation principale">
+                <ul class="LiquidGlass">
+                    <li><a href="index.html" aria-current="page">Accueil</a></li>
+                    <li><a href="projets.html">Projets</a></li>
+                    <li><a href="parcours.html">Parcours</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <p class="Numero">01 / 04</p>
+        </header>
 
-<body>
+        <main>
+            <!-- Présentation courte : les détails sont développés dans les autres pages. -->
+            <section class="accueil-hero" aria-labelledby="titre-accueil">
+                <div class="accueil-hero-texte">
+                    <div class="accueil-section-label accueil-section-label-sombre"><span>01 — PRÉSENTATION</span><span>PORTFOLIO PERSONNEL</span></div>
+                    <h1 id="titre-accueil">ARTHUR<br><span>BIZOT.</span></h1>
+                    <p class="accueil-intro">Étudiant en terminale Bac Pro CIEL, je m'intéresse au développement, aux réseaux et aux systèmes électroniques. Ce portfolio présente les projets qui me permettent de mettre ces domaines en pratique.</p>
 
-    <!-- ==========================================
-         01 — EN-TÊTE ET NAVIGATION LIQUID GLASS
-         ========================================== -->
+                    <!-- Les deux actions principales orientent vers les pages les plus utiles. -->
+                    <div class="accueil-actions">
+                        <a class="accueil-bouton accueil-bouton-principal" href="projets.html">Voir mes projets <span aria-hidden="true">↗</span></a>
+                        <a class="accueil-bouton accueil-bouton-secondaire" href="parcours.html">Découvrir mon parcours <span aria-hidden="true">↗</span></a>
+                    </div>
 
-    <main class="bordureenhaut">
+                    <p class="accueil-outils">HTML · CSS · JAVASCRIPT · UNITY · RÉSEAUX</p>
+                </div>
 
-        
-    <main>
-    <header class="menu">
-        <p class="Logo">AB.</p>
-        
-        
-        <nav>
-            <ul class="LiquidGlass">
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="projets.html">Projets</a></li>
-                <li><a href="parcours.html">Parcours</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+                <figure class="accueil-visuel">
+                    <!-- Les images générées illustrent des domaines d'intérêt ; elles ne montrent pas des réalisations réelles. -->
+                    <div class="accueil-carrousel" id="accueil-carrousel" role="region" aria-roledescription="carrousel" aria-label="Illustrations de mes domaines d'intérêt">
+                        <div class="accueil-carrousel-images">
+                            <img class="accueil-slide is-active" src="image/illustration-course.jpg" alt="Illustration générée d'une voiture de course sur un circuit, en référence à mon prototype Unity." aria-hidden="false" fetchpriority="high">
+                            <img class="accueil-slide" src="image/illustration-reseau.jpg" alt="Illustration générée d'équipements réseau et de câbles dans une salle informatique." aria-hidden="true" loading="lazy">
+                            <img class="accueil-slide" src="image/illustration-electronique.jpg" alt="Illustration générée d'une carte électronique reliée à plusieurs capteurs." aria-hidden="true" loading="lazy">
+                        </div>
+                        <!-- Commandes accessibles pour parcourir, choisir ou mettre en pause les images. -->
+                        <div class="accueil-carrousel-controles">
+                            <div class="accueil-carrousel-navigation">
+                                <button class="accueil-fleche-carrousel" type="button" data-direction="precedente" aria-label="Illustration précédente">←</button>
+                                <span class="accueil-compteur">01 / 03</span>
+                                <button class="accueil-fleche-carrousel" type="button" data-direction="suivante" aria-label="Illustration suivante">→</button>
+                            </div>
+                            <div class="accueil-points" aria-label="Choisir une illustration">
+                                <button class="accueil-point is-active" type="button" data-index="0" aria-label="Afficher l'illustration 1" aria-current="true"></button>
+                                <button class="accueil-point" type="button" data-index="1" aria-label="Afficher l'illustration 2"></button>
+                                <button class="accueil-point" type="button" data-index="2" aria-label="Afficher l'illustration 3"></button>
+                            </div>
+                            <button class="accueil-pause" type="button" aria-label="Mettre en pause le défilement">Pause</button>
+                        </div>
+                    </div>
+                    <figcaption>Illustrations générées — jeu vidéo, réseaux et électronique</figcaption>
+                </figure>
+            </section>
 
-        <p class="Numero">01 / 04</p>
-    </header> 
-        
-        <!-- Début du contenu principal du site -->
+            <!-- Aperçu de deux réalisations réelles déjà présentées en détail dans Projets. -->
+            <section class="accueil-projets" aria-labelledby="titre-selection">
+                <div class="accueil-section-label accueil-section-label-clair"><span>02 — RÉALISATIONS</span><span>PROJETS SÉLECTIONNÉS</span></div>
+                <div class="accueil-entete-section">
+                    <h2 id="titre-selection">Quelques projets<br>pour commencer.</h2>
+                    <a class="accueil-lien-section" href="projets.html">Tous mes projets <span aria-hidden="true">↗</span></a>
+                </div>
 
-    <main>
+                <div class="accueil-cartes-projets">
+                    <a class="accueil-carte-projet" href="projets.html#realisations">
+                        <img src="image/f1_game.png" alt="Capture du prototype de jeu de course développé sous Unity" loading="lazy">
+                        <div class="accueil-carte-legende">
+                            <span>01 / UNITY · C#</span>
+                            <h3>Prototype de jeu<br>de course.</h3>
+                            <span class="accueil-fleche" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                    <a class="accueil-carte-projet" href="projets.html#realisations">
+                        <img src="image/code.png" alt="Code source du portfolio personnel" loading="lazy">
+                        <div class="accueil-carte-legende">
+                            <span>02 / HTML · CSS · JAVASCRIPT</span>
+                            <h3>Un portfolio<br>fait maison.</h3>
+                            <span class="accueil-fleche" aria-hidden="true">↗</span>
+                        </div>
+                    </a>
+                </div>
+            </section>
 
-        <!-- ======================================
-             02 — PRÉSENTATION PERSONNELLE
-             ====================================== -->
+            <!-- Renvoi vers le parcours pour les expériences de stage et les compétences. -->
+            <section class="accueil-suite" aria-labelledby="titre-suite">
+                <div class="accueil-section-label accueil-section-label-sombre"><span>03 — OBJECTIF</span><span>SUITE D'ÉTUDES</span></div>
+                <div>
+                    <h2 id="titre-suite">Des cours aux<br>situations concrètes.</h2>
+                </div>
+                <p>Après mon Bac Pro CIEL, je souhaite poursuivre en BUT Informatique pour approfondir le développement et réaliser des projets plus complets.</p>
+                <a class="accueil-bouton accueil-bouton-clair" href="parcours.html">Voir mon parcours <span aria-hidden="true">↗</span></a>
+            </section>
+        </main>
 
-        <section class="partie1">
+        <!-- Pied de page : accès direct aux coordonnées. -->
+        <footer class="accueil-footer">
+            <div class="accueil-section-label accueil-section-label-sombre"><span>04 — CONTACT</span><span>ÉCHANGEONS</span></div>
+            <div>
+                <h2>Un projet ou<br>une question ?</h2>
+            </div>
+            <a class="accueil-bouton accueil-bouton-secondaire" href="contact.html">Me contacter <span aria-hidden="true">↗</span></a>
+            <small>© 2026 Arthur Bizot · PORTFOLIO PERSONNEL</small>
+        </footer>
+    </div>
 
-            <!-- Cercles décoratifs en arrière-plan -->
-            
-               <div class="Cercle" aria-hidden="true"></div>
-
-
-            <p>
-                Étudiant en
-                <a class="LienCiel"
-                   href="https://www.onisep.fr/ressources/univers-formation/formations/lycees/bac-pro-cybersecurite-informatique-et-reseaux-electronique/"
-                   target="_blank">
-                    Bac Pro CIEL
-                </a>
-            </p>
-
-            <h1 class="Titre">ARTHUR<br><span class= "bizot">BIZOT.</span></br></h1>
-
-            <h2 class="H2">
-                Ici Arthur Bizot
-                <em><strong>là pour vous servir</strong></em>
-            </h2>
-
-            <p id="intro">
-                Étudiant en terminale Bac Pro CIEL, je développe mes compétences en informatique, réseaux et électronique à travers mes projets.
-            </p>
-
-            <ol>
-                <li>Je suis en bac pro CIEL</li>
-                <li>Je suis allé au collège Jean Rostand</li>
-            </ol>
-
-            <a class="Info"
-               href="https://github.com/Arthurxk20"
-               target="_blank">
-                Ici vous pouvez trouver mon compte
-                <span class="Info-GitHub">GitHub</span>
-            </a>
-
-            <br>
-
-            <a href="PAGE 2.HTML">Aller à la page 2</a>
-
-            <a href="#mon-parcours-scolaire" class="Info">
-                Aller vers mon parcours scolaire
-            </a>
-
-        </section>
-
-
-        <!-- ======================================
-             03 — RÉALISATIONS ET PROJETS
-             ====================================== -->
-
-        <section class="partie2">
-
-            <img class="ImageCode"
-                 src="image/code.png"
-                 alt="Code source de mon portfolio"
-                 title="Code source de mon portfolio">
-
-        </section>
-
-
-        <!-- ======================================
-             04 — PARCOURS ET COMPÉTENCES
-             ====================================== -->
-
-        <section class="partie3">
-
-            <!-- Contenu à ajouter -->
-
-        </section>
-
-    </main>
-
-
-    <!-- ==========================================
-         05 — PIED DE PAGE ET CONTACT
-         ========================================== -->
-
-    <footer>
-
-        <p class="contact">04 — CONTACT</p>
-
-        <p>© 2026 Arthur Bizot. Tous droits réservés.</p>
-
-        <!-- Coordonnées professionnelles à ajouter -->
-
-    </footer>
+    <!-- Animation décorative déjà utilisée sur les autres pages. -->
     <script src="script.js"></script>
+    <!-- Contrôle du carrousel illustratif de la page d’accueil. -->
+    <script src="accueil.js"></script>
 </body>
-
 </html>

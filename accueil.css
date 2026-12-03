@@ -1,0 +1,564 @@
+/* Styles propres à l'accueil : les autres pages gardent leurs propres feuilles CSS. */
+
+/* Hero d'accueil : reprend les dégradés violets et les anneaux du site existant. */
+.accueil-hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 0.95fr) minmax(360px, 1.05fr);
+    gap: clamp(2rem, 5vw, 5rem);
+    align-items: center;
+    min-height: min(760px, calc(100vh - 100px));
+    padding: clamp(3rem, 7vw, 7rem) clamp(1.5rem, 7vw, 7rem);
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 82% 18%, #ad6bdc65, transparent 48%),
+        radial-gradient(ellipse at 10% 100%, #6237b6, transparent 55%),
+        linear-gradient(135deg, #2f1648, #503075 48%, #372050);
+}
+
+.accueil-hero-texte,
+.accueil-visuel {
+    position: relative;
+    z-index: 1;
+}
+
+ .accueil-label,
+.accueil-outils {
+    color: #dec8f1;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.accueil-hero h1 {
+    margin: 1rem 0 1.5rem;
+    color: #fff;
+    font-size: clamp(4.5rem, 9.5vw, 9rem);
+    font-weight: 850;
+    letter-spacing: -0.085em;
+    line-height: 0.82;
+}
+
+.accueil-hero h1 span {
+    color: #e5c9ff;
+}
+
+.accueil-intro {
+    max-width: 39rem;
+    color: #f3eafa;
+    font-size: clamp(1.05rem, 1.55vw, 1.3rem);
+    line-height: 1.75;
+}
+
+.accueil-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2rem;
+}
+
+.accueil-bouton {
+    display: inline-flex;
+    min-height: 3.2rem;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+    padding: 0.75rem 1.2rem;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 180ms ease, transform 180ms ease, border-color 180ms ease;
+}
+
+.accueil-bouton:hover {
+    transform: translateY(-2px);
+}
+
+.accueil-bouton:focus-visible,
+.accueil-lien-section:focus-visible,
+.accueil-carte-projet:focus-visible {
+    outline: 3px solid #e8caff;
+    outline-offset: 4px;
+}
+
+.accueil-bouton-principal {
+    border-color: #e9d7fb;
+    background: #e9d7fb;
+    color: #2f1648;
+}
+
+.accueil-bouton-principal:hover {
+    background: #fff;
+}
+
+.accueil-bouton-secondaire {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.accueil-bouton-secondaire:hover,
+.accueil-bouton-clair:hover {
+    background: rgba(255, 255, 255, 0.17);
+}
+
+.accueil-outils {
+    margin-top: 2.2rem;
+    font-size: 0.7rem;
+}
+
+.accueil-visuel {
+    margin: 0;
+    padding: 0.7rem;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 1.4rem;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 24px 70px rgba(12, 4, 20, 0.35), inset 0 1px 2px rgba(255, 255, 255, 0.35);
+}
+
+.accueil-visuel img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.5;
+    border-radius: 0.9rem;
+    object-fit: cover;
+}
+
+.accueil-visuel figcaption {
+    padding: 0.8rem 0.35rem 0.2rem;
+    color: #eadcf5;
+    font-size: 0.8rem;
+}
+
+.accueil-index-visuel {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 999px;
+    background: rgba(29, 18, 46, 0.72);
+    color: #fff;
+    font-size: 0.75rem;
+}
+
+/* Aperçu visuel des réalisations : les descriptions complètes sont dans projets.html. */
+.accueil-projets {
+    padding: clamp(4rem, 8vw, 8rem) clamp(1.5rem, 7vw, 7rem);
+    background: #f0eaf4;
+    color: #241830;
+}
+
+.accueil-entete-section {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 1rem 2rem;
+    margin-bottom: 2.5rem;
+}
+
+.accueil-entete-section h2,
+.accueil-suite h2,
+.accueil-footer h2 {
+    margin: 0;
+    font-size: clamp(2.4rem, 5vw, 4.7rem);
+    letter-spacing: -0.06em;
+    line-height: 0.98;
+}
+
+.accueil-lien-section {
+    color: #4a2d68;
+    font-weight: 700;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.35em;
+}
+
+.accueil-cartes-projets {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(1rem, 2.5vw, 2.2rem);
+}
+
+.accueil-carte-projet {
+    position: relative;
+    display: block;
+    min-height: 360px;
+    overflow: hidden;
+    border-radius: 1.2rem;
+    background: #2f1648;
+    color: #fff;
+    text-decoration: none;
+}
+
+.accueil-carte-projet::after {
+    position: absolute;
+    inset: 20% 0 0;
+    background: linear-gradient(180deg, transparent, rgba(20, 10, 30, 0.92));
+    content: "";
+}
+
+.accueil-carte-projet img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+    transition: transform 450ms ease;
+}
+
+.accueil-carte-projet:hover img {
+    transform: scale(1.035);
+}
+
+.accueil-carte-legende {
+    position: absolute;
+    z-index: 1;
+    right: 1.5rem;
+    bottom: 1.5rem;
+    left: 1.5rem;
+}
+
+.accueil-carte-legende > span:first-child {
+    color: #e1c9f3;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.accueil-carte-legende h3 {
+    margin: 0.6rem 0 0;
+    font-size: clamp(1.8rem, 3.4vw, 3rem);
+    letter-spacing: -0.055em;
+    line-height: 0.98;
+}
+
+.accueil-fleche {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    font-size: 1.5rem;
+}
+
+/* Bandeau d'orientation vers les expériences et compétences du parcours. */
+.accueil-suite {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr auto;
+    align-items: center;
+    gap: 2rem;
+    padding: clamp(3rem, 7vw, 6rem) clamp(1.5rem, 7vw, 7rem);
+    background: #2f1648;
+    color: #fff;
+}
+
+.accueil-suite .accueil-label,
+.accueil-footer .accueil-label {
+    color: #d7b9ef;
+}
+
+.accueil-suite > p {
+    max-width: 34rem;
+    margin: 0;
+    color: #eee2f6;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.accueil-bouton-clair {
+    white-space: nowrap;
+}
+
+/* Pied de page compact, avec accès visible aux coordonnées. */
+.accueil-footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: end;
+    gap: 2rem;
+    padding: clamp(3rem, 7vw, 6rem) clamp(1.5rem, 7vw, 7rem) 2rem;
+    background: #1d122e;
+}
+
+.accueil-footer .accueil-label {
+    margin-top: 0;
+}
+
+.accueil-footer small {
+    grid-column: 1 / -1;
+    color: #c9b7d7;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+}
+
+/* Réorganise les colonnes pour les tablettes et les téléphones. */
+@media (max-width: 900px) {
+    .accueil-hero {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .accueil-visuel {
+        max-width: 700px;
+    }
+
+    .accueil-suite {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .accueil-suite .accueil-bouton {
+        justify-self: start;
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 640px) {
+    .accueil-page .menu {
+        grid-template-columns: auto 1fr;
+        gap: 0.5rem;
+        padding-inline: 1rem;
+    }
+
+    .accueil-page .Logo {
+        margin-left: 0;
+    }
+
+    .accueil-page .Numero {
+        display: none;
+    }
+
+    .accueil-page .LiquidGlass {
+        gap: 0.8rem;
+        width: 100%;
+        padding: 0.75rem 0.9rem;
+    }
+
+    .accueil-page .LiquidGlass a {
+        font-size: 0.95rem;
+    }
+
+    .accueil-page nav li:not(:last-child)::after {
+        margin-left: 0.35rem;
+    }
+
+    .accueil-hero {
+        padding: 3.5rem 1.25rem;
+    }
+
+    .accueil-hero h1 {
+        font-size: clamp(4rem, 17vw, 6rem);
+    }
+
+    .accueil-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .accueil-bouton {
+        width: 100%;
+    }
+
+    .accueil-projets {
+        padding-inline: 1.25rem;
+    }
+
+    .accueil-entete-section {
+        grid-template-columns: 1fr;
+    }
+
+    .accueil-cartes-projets {
+        grid-template-columns: 1fr;
+    }
+
+    .accueil-carte-projet,
+    .accueil-carte-projet img {
+        min-height: 300px;
+    }
+
+    .accueil-suite {
+        grid-template-columns: 1fr;
+        padding-inline: 1.25rem;
+    }
+
+    .accueil-suite .accueil-bouton {
+        grid-column: auto;
+    }
+
+    .accueil-footer {
+        grid-template-columns: 1fr;
+        padding-inline: 1.25rem;
+    }
+
+    .accueil-footer small {
+        grid-column: auto;
+    }
+}
+
+/* Les visiteurs qui réduisent les animations gardent un affichage stable. */
+@media (prefers-reduced-motion: reduce) {
+    .accueil-page *,
+    .accueil-page *::before,
+    .accueil-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+
+/* Contraste du titre sur le fond clair. */
+.accueil-projets h2 {
+    color: #241830;
+}
+
+/* Le carrousel garde une taille stable pendant le changement d'image. */
+.accueil-carrousel-images {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 3 / 2;
+    border-radius: 0.9rem;
+    background: #241830;
+}
+
+.accueil-carrousel .accueil-slide {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    aspect-ratio: auto;
+    border-radius: 0;
+    object-fit: cover;
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(1.015);
+    transition: opacity 450ms ease, transform 700ms ease, visibility 450ms;
+}
+
+.accueil-carrousel .accueil-slide.is-active {
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1);
+}
+
+.accueil-carrousel-controles {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 0.2rem 0.1rem;
+}
+
+.accueil-carrousel-navigation,
+.accueil-points {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.accueil-fleche-carrousel,
+.accueil-pause {
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.38);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.accueil-fleche-carrousel:hover,
+.accueil-pause:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.accueil-compteur {
+    min-width: 3.8rem;
+    color: #f5ecfb;
+    font-size: 0.76rem;
+    font-variant-numeric: tabular-nums;
+    text-align: center;
+}
+
+.accueil-point {
+    width: 0.65rem;
+    height: 0.65rem;
+    padding: 0;
+    border: 1px solid #e8d8f4;
+    border-radius: 999px;
+    background: transparent;
+    cursor: pointer;
+}
+
+.accueil-point.is-active {
+    width: 1.35rem;
+    background: #e8d8f4;
+}
+
+.accueil-fleche-carrousel:focus-visible,
+.accueil-pause:focus-visible,
+.accueil-point:focus-visible {
+    outline: 3px solid #f3e7ff;
+    outline-offset: 3px;
+}
+
+@media (max-width: 480px) {
+    .accueil-carrousel-controles {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .accueil-points {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+/* Les visiteurs qui préfèrent limiter les animations gardent les commandes manuelles. */
+@media (prefers-reduced-motion: reduce) {
+    .accueil-carrousel .accueil-slide {
+        transition: none;
+    }
+}
+
+
+/* Libellés de section et filets : même présentation que sur les autres pages. */
+.accueil-section-label {
+    display: flex;
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+    color: #dec8f1;
+    font: 0.7rem monospace;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.accueil-section-label-clair {
+    border-color: #a99bb5;
+    color: #66596e;
+}
+
+.accueil-hero .accueil-section-label {
+    margin-bottom: clamp(2rem, 4vw, 4rem);
+}
+
+.accueil-projets .accueil-section-label {
+    margin-bottom: 2rem;
+}
+
+.accueil-suite .accueil-section-label {
+    margin-bottom: 0;
+}
+
+.accueil-footer .accueil-section-label {
+    margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+    .accueil-section-label {
+        font-size: 0.62rem;
+        letter-spacing: 0.06em;
+    }
+}
