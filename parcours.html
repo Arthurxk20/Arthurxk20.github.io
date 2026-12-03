@@ -36,16 +36,12 @@
                     <p>Actuellement en terminale Bac Pro <span class="ciel">CIEL</span> (Cybersécurité, Informatique et réseaux, Électronique), je développe mes compétences à travers ma formation et mes projets scolaires, personnels.</p>
                 </div>
 
-                <!-- CV : ajouter la version publique du PDF dans documents/CV.pdf.
-                     Le bouton s'active lorsque le fichier est accessible. -->
                 <div class="cv-zone">
                     <div>
                         <strong>Curriculum vitae (cv)</strong>
                         <small>DOCUMENT PDF</small>
                     </div>
                     <span><a class="parcours-bouton" id="cv-lien" href="image/Bizot_Arthur_CV.pdf" download>  Télécharger mon CV </a></span>
-                       
-                    </a>
                 </div>
             </section>
 
@@ -166,25 +162,5 @@
     <!-- Même animation de bulle que sur les autres pages -->
     <script src="script.js"></script>
 
-    <!-- Évite un lien de téléchargement cassé tant que le CV n'est pas ajouté.
-         Sur GitHub Pages ou un serveur local, le bouton s'active automatiquement
-         dès que documents/CV.pdf est accessible. -->
-    <script>
-        (() => {
-            const lien = document.getElementById("cv-lien");
-            const indisponible = document.getElementById("cv-indisponible");
-
-            fetch(lien.href, { method: "HEAD" })
-                .then(reponse => {
-                    if (reponse.ok) {
-                        lien.hidden = false;
-                        indisponible.hidden = true;
-                    }
-                })
-                .catch(() => {
-                    // Conserve l'indication si le fichier n'est pas accessible.
-                });
-        })();
-    </script>
 </body>
 </html>
