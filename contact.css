@@ -11,20 +11,6 @@
     position: relative;
 }
 
-/* Le titre est plus long que celui de l'accueil : adaptation sur petits écrans.
-   Sur grand écran, on conserve la taille et les marges de .Titre et .bizot. */
-@media (max-width: 1250px) {
-    .contact-page .partie1 .Titre {
-        font-size: clamp(2rem, 8.75vw, 7rem);
-        margin-inline: clamp(0rem, 5vw, 7rem);
-    }
-
-    .contact-page .partie1 .bizot {
-        margin-inline: 0;
-        margin-left: clamp(0rem, 5vw, 7rem);
-    }
-}
-
 /* Le modèle de boîte du formulaire ne modifie pas le menu partagé. */
 .contact, .contact *, .contact-page footer {
     box-sizing: border-box;
@@ -159,30 +145,6 @@ footer {
 }
 
 /* 05 — Adaptation aux écrans étroits (contact uniquement) */
-@media (max-width: 1100px) {
-    .contact-page .menu {
-        padding-inline: 3%;
-    }
-
-    .contact-page .LiquidGlass {
-        gap: clamp(.5rem, 2vw, 2.5rem);
-        padding: .8rem 1rem;
-    }
-
-    .contact-page .LiquidGlass a {
-        font-size: clamp(.85rem, 2.2vw, 1.8rem);
-    }
-
-    .contact-page nav li:not(:last-child)::after {
-        margin-left: clamp(.4rem, 1vw, 2em);
-    }
-
-    .contact-page .Logo, .contact-page .Numero {
-        margin: 0;
-        font-size: 1.2em;
-    }
-}
-
 @media (max-width: 650px) {
     .contact-grid, .field-row {
         grid-template-columns: 1fr;

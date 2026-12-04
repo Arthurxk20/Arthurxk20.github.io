@@ -22,8 +22,7 @@
     z-index: 1;
 }
 
- .accueil-label,
-.accueil-outils {
+ .accueil-outils {
     color: #dec8f1;
     font-size: 0.78rem;
     font-weight: 700;
@@ -128,18 +127,6 @@
     padding: 0.8rem 0.35rem 0.2rem;
     color: #eadcf5;
     font-size: 0.8rem;
-}
-
-.accueil-index-visuel {
-    position: absolute;
-    top: 1.2rem;
-    right: 1.2rem;
-    padding: 0.6rem 0.75rem;
-    border: 1px solid rgba(255, 255, 255, 0.35);
-    border-radius: 999px;
-    background: rgba(29, 18, 46, 0.72);
-    color: #fff;
-    font-size: 0.75rem;
 }
 
 /* Aperçu visuel des réalisations : les descriptions complètes sont dans projets.html. */
@@ -250,11 +237,6 @@
     color: #fff;
 }
 
-.accueil-suite .accueil-label,
-.accueil-footer .accueil-label {
-    color: #d7b9ef;
-}
-
 .accueil-suite > p {
     max-width: 34rem;
     margin: 0;
@@ -275,10 +257,6 @@
     gap: 2rem;
     padding: clamp(3rem, 7vw, 6rem) clamp(1.5rem, 7vw, 7rem) 2rem;
     background: #1d122e;
-}
-
-.accueil-footer .accueil-label {
-    margin-top: 0;
 }
 
 .accueil-footer small {

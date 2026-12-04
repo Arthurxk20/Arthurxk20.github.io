@@ -49,7 +49,7 @@
                     <div>
                         <h2>Et si on<br>échangeait ?</h2>
                         <p>Pour discuter de mon parcours, de mes réalisations ou d'une opportunité, vous pouvez utiliser ce formulaire.</p>
-                        <a class="github" href="https://github.com/Arthurxk20" target="_blank" rel="noopener">
+                        <a class="github" href="https://github.com/Arthurxk20" target="_blank" rel="noopener noreferrer">
                             <span>Découvrir mon GitHub</span><span>↗</span>
                         </a>
                     </div>
@@ -125,7 +125,7 @@
                         ? "Le formulaire de contact est momentanément indisponible."
                         : "Le service n'a pas confirmé l'envoi. Veuillez réessayer ultérieurement.";
                 }
-            } catch (erreur) {
+            } catch {
                 statut.dataset.state = "error";
                 statut.textContent = "Impossible de confirmer l'envoi. Vérifiez votre connexion avant de réessayer.";
             } finally {

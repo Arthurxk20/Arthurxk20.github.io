@@ -91,7 +91,7 @@
 }
 
 .projets-page .projets-liste h2,
-.projets-page .projets-suite h2 {
+.projets-page .formations-section h2 {
     font-size: clamp(2.4rem,5vw,4.5rem);
     line-height: 1;
     letter-spacing: -.06em;
@@ -225,16 +225,59 @@
     text-underline-offset: .3em;
 }
 
-/* 03 — Dernière section et pied de page */
-.projets-page .projets-suite {
-    padding: 3rem 7%;
-    background: linear-gradient(120deg,#4d266d,#76539e);
+/* 03 — Formations et habilitations */
+.projets-page .formations-section {
+    padding: clamp(2.5rem, 6vw, 5rem) 7%;
+    background: #e8def0;
+    color: #241830;
 }
 
-.projets-page .projets-suite a {
-    color: #fff;
-    text-underline-offset: .3em;
+.projets-page .formations-section h2 {
+    margin-bottom: 1rem;
+    color: #241830;
 }
+
+.projets-page .formations-intro {
+    max-width: 46rem;
+    color: #66596E;
+    line-height: 1.65;
+}
+
+.projets-page .formations-cartes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1rem, 2.5vw, 2rem);
+    margin-top: 2rem;
+}
+
+.projets-page .formation-carte {
+    min-width: 0;
+    padding: clamp(1.2rem, 2.5vw, 2rem);
+    border: 1px solid #c9b9d5;
+    border-radius: .6rem;
+    background: #F7F3F9;
+}
+
+.projets-page .formation-carte h3 {
+    margin: .55rem 0;
+    color: #241830;
+    font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+}
+
+.projets-page .formation-carte p:last-child {
+    margin-bottom: 0;
+    color: #66596E;
+    line-height: 1.65;
+}
+
+.projets-page .formation-statut {
+    margin: 0;
+    color: #694587;
+    font: .7rem monospace;
+    letter-spacing: .08em;
+}
+
+/* 04 — Pied de page commun aux pages de contenu */
 
 .projets-page footer {
     display: flex;
@@ -273,7 +316,8 @@
 }
 
 @media (max-width: 760px) {
-    .projets-page .projet, .projets-page .projet-alterne {
+    .projets-page .projet, .projets-page .projet-alterne,
+    .projets-page .formations-cartes {
         grid-template-columns: minmax(0, 1fr);
     }
     .projets-page .projet-alterne .projet-visuel,
