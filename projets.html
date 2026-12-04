@@ -75,7 +75,7 @@
                     </div>
                     <div class="projet-texte">
                         <p class="projet-numero">02 / PROJET PERSONNEL</p>
-                        <h3>Un portfolio<br>fait maison.</h3>
+                        <h3>Mon Portfolio</h3>
                         <p>Conception de mon site personnel pour présenter mon parcours et mes compétences. Ce projet me permet de pratiquer le développement web, la gestion de versions et la publication d'un site.</p>
                         <ul class="projet-tags" aria-label="Technologies">
                             <li>HTML</li><li>CSS</li><li>JavaScript</li><li>
@@ -95,23 +95,8 @@
                 <!-- Projet scolaire : illustration de principe, pas une photo du montage. -->
                 <article class="projet projet-alterne">
                     <div class="projet-visuel visuel-schema">
-                        <svg viewBox="0 0 480 280" role="img" aria-labelledby="lumivolt-schema">
-                            <title id="lumivolt-schema">Schéma illustratif d'une chambre connectée avec volets et ventilateur</title>
-                            <g fill="none" stroke="#EAD9FA" stroke-width="2">
-                                <path d="M75 230V50H405V230Z" opacity=".6"/>
-                                <rect x="105" y="75" width="125" height="100" rx="4"/>
-                                <path d="M115 88H220 M115 102H220 M115 116H220 M115 130H220 M115 144H220 M115 158H220" opacity=".7"/>
-                                <circle cx="326" cy="125" r="48"/>
-                                <circle cx="326" cy="125" r="8" fill="#EAD9FA"/>
-                                <path d="M326 117C306 81 353 84 338 119 M334 129C374 126 349 168 329 138 M318 129C298 164 275 125 315 120"/>
-                                <path d="M168 175V208H326V173" stroke-dasharray="5 6" opacity=".65"/>
-                            </g>
-                            <g fill="#EAD9FA" font-family="monospace" font-size="12" text-anchor="middle">
-                                <text x="168" y="196">VOLETS</text><text x="326" y="190">VENTILATEUR</text>
-                                <text x="240" y="252">CHAMBRE CONNECTÉE</text>
-                            </g>
-                        </svg>
-                        <span class="visuel-legende">Illustration de principe</span>
+                    <img src="image/Chambre connectée.png" alt="Illustration d'une chambre connectée avec capteurs et actionneurs" loading="lazy">
+                        <span class="visuel-legende">illustration du projet intégré dans une chambre</span>
                     </div>
                     <div class="projet-texte">
                         <p class="projet-numero">03 / PROJET SCOLAIRE — BAC PRO CIEL</p>
@@ -122,7 +107,28 @@
                         </ul>
                         <details>
                             <summary>En savoir plus</summary>
-                            <p>Le projet permet d'aborder le fonctionnement des actionneurs, leur intégration dans un système connecté et les vérifications nécessaires au bon fonctionnement du montage.</p>
+                           <p>Projet de Bac Pro CIEL réalisé en équipe : nous avons conçu Lumivolt Connect, un système de chambre connectée qui associe capteurs, actionneurs et application mobile. Ma contribution s’est portée sur la commande des moteurs des volets et du ventilateur.</p>
+
+                            <ul class="projet-tags" aria-label="Technologies">
+                           <li>Arduino Uno</li>
+                           <li>C/C++</li>
+                           <li>MIT App Inventor</li>
+                           <li>Capteurs</li>
+                           <li>Domotique</li>
+                            </ul>
+
+                                <details>
+                             <summary>Découvrir les aspects techniques</summary>
+
+                              <p><strong>Acquisition des données :</strong> une carte Arduino Uno récupère les mesures d’un capteur de luminosité LDR et d’un capteur de température LM35. Des fins de course indiquent les positions limites des volets.</p>
+
+                             <p><strong>Ma contribution :</strong> j’ai travaillé sur la commande des volets et du ventilateur. Le moteur des volets est piloté par un module L298N, tandis que le ventilateur, qui tourne dans un seul sens, est commandé par un MOSFET.</p>
+
+                            <p><strong>Commande mobile :</strong> une application créée avec MIT App Inventor communique avec l’Arduino par Bluetooth grâce au module HC-05. Elle permet de commander les volets, l’éclairage et le ventilateur.</p>
+
+                              <p><strong>Outils :</strong> le projet s’appuie sur Arduino IDE pour programmer la carte, Tinkercad pour simuler les montages et MIT App Inventor pour créer l’application.</p>
+                              
+                              <p> Pour plus d'informations, consultez le dossier de projet.  <a href="image/Dossier_technique_Lumivolt_Connect.pdf" target="_blank">Dossier technique</a></p>
                         </details>
                     </div>
                 </article>
@@ -171,7 +177,7 @@
 
         <footer>
             <span>© 2026 — Arthur Bizot</span>
-            <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
+            <span>INFORMATIQUE & TECHNOLOGIES</span>
         </footer>
     </div>
     <!-- Le même script anime la bulle sur toutes les pages. -->
