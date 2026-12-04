@@ -46,9 +46,8 @@
                 <!-- Projet personnel : prototype de jeu de course sous Unity. -->
                 <article class="projet projet-principal">
                     <div class="projet-visuel visuel-schema">
-                    <img src="image/f1_game.png" alt="image du jeu dans unity">
-                            <title id="f1-schema">Illustration stylisée d'une monoplace de Formule 1 vue du dessus</title>
-                        <span class="visuel-legende">capture du moteur de jeu</span>
+                    <img src="image/f1_game.png" alt="Capture du prototype de jeu de course développé sous Unity">
+                        <span class="visuel-legende">Capture du prototype sous Unity</span>
                     </div>
                     <div class="projet-texte">
                         <p class="projet-numero">01 / PROJET PERSONNEL — EN DÉVELOPPEMENT</p>
@@ -61,7 +60,7 @@
                             <summary>Découvrir les aspects techniques</summary>
                             <p><strong>Conduite :</strong> gestion de la direction, de la propulsion arrière, du freinage et de la synchronisation visuelle des roues avec les WheelCollider d'Unity.</p>
                             <p><strong>Physique :</strong> travail sur le centre de gravité et modèle simplifié d'appui aérodynamique dépendant de la vitesse, ainsi qu'animation du volant.</p>
-                            <p><strong>Motorisation :</strong> prototype distinct de régime moteur, de boîte automatique à sept rapports et d'estimation de la vitesse. Il reste à intégrer et à valider avec la physique de la voiture.</p>
+                            <p><strong>Motorisation :</strong> un second prototype porte sur le régime moteur, une boîte automatique à sept rapports et l’estimation de la vitesse. Il reste à intégrer et à valider avec la physique de la voiture.</p>
                             <p><strong>Interface :</strong> gestion des panneaux du menu principal, des options et des crédits, avec navigation entre scènes.</p>
                             <p>Le jeu est encore un prototype : je poursuis l'apprentissage de la programmation et de la simulation automobile.</p>
                         </details>
@@ -75,14 +74,10 @@
                     </div>
                     <div class="projet-texte">
                         <p class="projet-numero">02 / PROJET PERSONNEL</p>
-                        <h3>Un portfolio<br>fait maison.</h3>
+                        <h3>Mon portfolio.</h3>
                         <p>Conception de mon site personnel pour présenter mon parcours et mes compétences. Ce projet me permet de pratiquer le développement web, la gestion de versions et la publication d'un site.</p>
                         <ul class="projet-tags" aria-label="Technologies">
-                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>
-                        <a href="https://github.com/Arthurxk20" target="_blank" rel="noopener">
-                         GitHub
-                         </a>
-                            </li>
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Git</li>
                         </ul>
                         <details>
                             <summary>En savoir plus</summary>
@@ -95,23 +90,8 @@
                 <!-- Projet scolaire : illustration de principe, pas une photo du montage. -->
                 <article class="projet projet-alterne">
                     <div class="projet-visuel visuel-schema">
-                        <svg viewBox="0 0 480 280" role="img" aria-labelledby="lumivolt-schema">
-                            <title id="lumivolt-schema">Schéma illustratif d'une chambre connectée avec volets et ventilateur</title>
-                            <g fill="none" stroke="#EAD9FA" stroke-width="2">
-                                <path d="M75 230V50H405V230Z" opacity=".6"/>
-                                <rect x="105" y="75" width="125" height="100" rx="4"/>
-                                <path d="M115 88H220 M115 102H220 M115 116H220 M115 130H220 M115 144H220 M115 158H220" opacity=".7"/>
-                                <circle cx="326" cy="125" r="48"/>
-                                <circle cx="326" cy="125" r="8" fill="#EAD9FA"/>
-                                <path d="M326 117C306 81 353 84 338 119 M334 129C374 126 349 168 329 138 M318 129C298 164 275 125 315 120"/>
-                                <path d="M168 175V208H326V173" stroke-dasharray="5 6" opacity=".65"/>
-                            </g>
-                            <g fill="#EAD9FA" font-family="monospace" font-size="12" text-anchor="middle">
-                                <text x="168" y="196">VOLETS</text><text x="326" y="190">VENTILATEUR</text>
-                                <text x="240" y="252">CHAMBRE CONNECTÉE</text>
-                            </g>
-                        </svg>
-                        <span class="visuel-legende">Illustration de principe</span>
+                    <img src="image/Chambre connectée.png" alt="Illustration d'une chambre connectée avec capteurs et actionneurs" loading="lazy">
+                        <span class="visuel-legende">illustration du projet intégré dans une chambre</span>
                     </div>
                     <div class="projet-texte">
                         <p class="projet-numero">03 / PROJET SCOLAIRE — BAC PRO CIEL</p>
@@ -122,8 +102,30 @@
                         </ul>
                         <details>
                             <summary>En savoir plus</summary>
-                            <p>Le projet permet d'aborder le fonctionnement des actionneurs, leur intégration dans un système connecté et les vérifications nécessaires au bon fonctionnement du montage.</p>
-                        </details>
+                           <p>Projet de Bac Pro CIEL réalisé en équipe : nous avons conçu Lumivolt Connect, un système de chambre connectée qui associe capteurs, actionneurs et application mobile. Ma contribution s’est portée sur la commande des moteurs des volets et du ventilateur.</p>
+
+                            <ul class="projet-tags" aria-label="Technologies">
+                           <li>Arduino Uno</li>
+                           <li>C/C++</li>
+                           <li>MIT App Inventor</li>
+                           <li>Capteurs</li>
+                           <li>Domotique</li>
+                            </ul>
+
+                                <details>
+                             <summary>Découvrir les aspects techniques</summary>
+
+                              <p><strong>Acquisition des données :</strong> une carte Arduino Uno récupère les mesures d’un capteur de luminosité LDR et d’un capteur de température LM35. Des fins de course indiquent les positions limites des volets.</p>
+
+                             <p><strong>Ma contribution :</strong> j’ai travaillé sur la commande des volets et du ventilateur. Le moteur des volets est piloté par un module L298N, tandis que le ventilateur, qui tourne dans un seul sens, est commandé par un MOSFET.</p>
+
+                            <p><strong>Commande mobile :</strong> une application créée avec MIT App Inventor communique avec l’Arduino par Bluetooth grâce au module HC-05. Elle permet de commander les volets, l’éclairage et le ventilateur.</p>
+
+                              <p><strong>Outils :</strong> le projet s’appuie sur Arduino IDE pour programmer la carte, Tinkercad pour simuler les montages et MIT App Inventor pour créer l’application.</p>
+                              
+                              <p>Pour plus d’informations, consultez le dossier de projet. <a href="image/Dossier_technique_Lumivolt_Connect.pdf" target="_blank" rel="noopener noreferrer">Dossier technique</a></p>
+                                </details>
+                            </details>
                     </div>
                 </article>
 
@@ -161,11 +163,32 @@
                 </article>
             </section>
 
-            <!-- 04 — Invitation à échanger -->
-            <section class="projets-suite">
-                <p class="projets-eyebrow">ET LA SUITE ?</p>
-                <h2>Continuons à<br>construire.</h2>
-                <a href="contact.html">Me contacter ↗</a>
+            <!-- 04 — Formations et habilitations -->
+            <section class="formations-section" aria-labelledby="titre-formations">
+                <div class="sectionlabel">
+                    <span>04 — FORMATIONS</span>
+                    <span>DIPLÔMES &amp; HABILITATIONS</span>
+                </div>
+                <h2 id="titre-formations">Formations,<br>diplômes et habilitations.</h2>
+                <p class="formations-intro">Un espace pour présenter mon parcours de formation, les diplômes préparés, les cours suivis en ligne et les habilitations obtenues.</p>
+
+                <div class="formations-cartes">
+                    <article class="formation-carte">
+                        <p class="formation-statut">EN COURS</p>
+                        <h3>Bac Pro CIEL</h3>
+                        <p>Cybersécurité, Informatique et réseaux, Électronique — formation en cours.</p>
+                    </article>
+                    <article class="formation-carte">
+                        <p class="formation-statut">FORMATION EN LIGNE</p>
+                        <h3>OpenClassrooms</h3>
+                        <p>Cours suivis, compétences travaillées et certificat de réussite de parcours HTML 5 et <br> CSS 3 sur <span class="open-classrooms">OpenClassrooms</span>.</p>
+                    </article>
+                    <article class="formation-carte">
+                        <p class="formation-statut">OBTENUS</p>
+                        <h3>Habilitations</h3>
+                        <p>Habilitations électriques obtenues : <span class="BR">BR</span> pour les interventions générales et <span class="B1V">B1V</span> pour les travaux électriques au voisinage, en basse tension et très basse tension.</p>
+                    </article>
+                </div>
             </section>
         </main>
 

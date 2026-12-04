@@ -118,15 +118,6 @@
     background: #ffffff30;
 }
 
-.parcours-page .parcours-bouton[aria-disabled="true"] {
-    opacity: .8;
-    cursor: default;
-}
-
-.parcours-page [hidden] {
-    display: none !important;
-}
-
 /* 03 — Sections : couleurs explicites pour neutraliser le p, H2 blanc global. */
 .parcours-page .parcours-section {
     padding: clamp(2rem, 5vw, 4rem) 7%;
