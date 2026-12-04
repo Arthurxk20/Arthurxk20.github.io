@@ -363,3 +363,16 @@
 @media (prefers-reduced-motion: reduce) {
     .projets-page * { transition: none !important; }
 }
+
+
+.open-classrooms
+{
+    color: #503075;
+    font-weight: 700;
+}
+
+.BR,
+.B1V {
+    color: #503075;
+    font-weight: 700;
+}
