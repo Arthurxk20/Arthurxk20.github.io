@@ -277,6 +277,66 @@
     letter-spacing: .08em;
 }
 
+/* Trait et texte qui annoncent la page Parcours. */
+.projets-page .parcours-transition {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-top: clamp(2rem, 4vw, 3rem);
+    padding-top: clamp(1.3rem, 3vw, 2rem);
+    border-top: 1px solid #c9b9d5;
+}
+
+.projets-page .parcours-transition__texte {
+    max-width: 42rem;
+}
+
+.projets-page .parcours-transition__label {
+    margin: 0 0 .55rem;
+    color: #694587;
+    font: .7rem monospace;
+    letter-spacing: .1em;
+}
+
+.projets-page .parcours-transition__texte p:last-child {
+    margin: 0;
+    color: #66596E;
+    line-height: 1.65;
+}
+
+/* Bouton en verre liquide vers la page Parcours. */
+.projets-page .parcours-transition__bouton {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: .65rem;
+    padding: .85rem 1.2rem;
+    border: 1px solid rgba(80, 48, 117, .28);
+    border-radius: 999px;
+    color: #503075;
+    background: linear-gradient(135deg, rgba(255, 255, 255, .78), rgba(226, 211, 242, .52));
+    -webkit-backdrop-filter: blur(14px) saturate(160%);
+    backdrop-filter: blur(14px) saturate(160%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 8px 22px rgba(80, 48, 117, .12);
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
+}
+
+.projets-page .parcours-transition__bouton:hover {
+    transform: translateY(-2px) scale(1.03);
+    background: linear-gradient(135deg, rgba(255, 255, 255, .95), rgba(226, 211, 242, .75));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), 0 10px 26px rgba(80, 48, 117, .2);
+}
+
+@media (max-width: 760px) {
+    .projets-page .parcours-transition {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
 /* 04 — Pied de page commun aux pages de contenu */
 
 .projets-page footer {
@@ -365,10 +425,16 @@
 }
 
 
-.open-classrooms
-{
+.open-classrooms {
+    display: inline-block;
     color: #503075;
     font-weight: 700;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+}
+
+.open-classrooms:hover {
+    transform: scale(1.07);
 }
 
 .BR,
