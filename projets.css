@@ -315,16 +315,10 @@
     border: 1px solid rgba(80, 48, 117, .28);
     border-radius: 999px;
     color: #503075;
-    background: linear-gradient(
-        135deg,
-        rgba(255, 255, 255, .78),
-        rgba(226, 211, 242, .52)
-    );
+    background: linear-gradient(135deg, rgba(255, 255, 255, .78), rgba(226, 211, 242, .52));
     -webkit-backdrop-filter: blur(14px) saturate(160%);
     backdrop-filter: blur(14px) saturate(160%);
-    box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, .9),
-        0 8px 22px rgba(80, 48, 117, .12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), 0 8px 22px rgba(80, 48, 117, .12);
     font-weight: 700;
     text-decoration: none;
     transition: transform .22s ease, box-shadow .22s ease, background .22s ease;
@@ -332,14 +326,15 @@
 
 .projets-page .parcours-transition__bouton:hover {
     transform: translateY(-2px) scale(1.03);
-    background: linear-gradient(
-        135deg,
-        rgba(255, 255, 255, .95),
-        rgba(226, 211, 242, .75)
-    );
-    box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, .95),
-        0 10px 26px rgba(80, 48, 117, .2);
+    background: linear-gradient(135deg, rgba(255, 255, 255, .95), rgba(226, 211, 242, .75));
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .95), 0 10px 26px rgba(80, 48, 117, .2);
+}
+
+@media (max-width: 760px) {
+    .projets-page .parcours-transition {
+        align-items: flex-start;
+        flex-direction: column;
+    }
 }
 
 /* 04 — Pied de page commun aux pages de contenu */
@@ -432,12 +427,16 @@
 
 .open-classrooms {
     display: inline-block;
+    color: #503075;
+    font-weight: 700;
+    text-decoration: none;
     transition: transform 0.2s ease;
 }
 
 .open-classrooms:hover {
     transform: scale(1.07);
 }
+
 .BR,
 .B1V {
     color: #503075;
