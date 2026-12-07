@@ -365,12 +365,14 @@
 }
 
 
-.open-classrooms
-{
-    color: #503075;
-    font-weight: 700;
+.open-classrooms {
+    display: inline-block;
+    transition: transform 0.2s ease;
 }
 
+.open-classrooms:hover {
+    transform: scale(1.07);
+}
 .BR,
 .B1V {
     color: #503075;
