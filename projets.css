@@ -154,12 +154,6 @@
     box-shadow: 0 12px 30px #1d122e60;
 }
 
-.projets-page .projet-visuel svg {
-    display: block;
-    width: 100%;
-    max-width: 34rem;
-    height: auto;
-}
 
 .projets-page .visuel-legende {
     color: #EAD9FA;
