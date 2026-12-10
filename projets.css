@@ -443,3 +443,10 @@
     color: #503075;
     font-weight: 700;
 }
+.accueil-outils {
+    margin-top: 2.2rem;
+    color: #dec8f1;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
