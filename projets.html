@@ -33,7 +33,7 @@
                 <h1 class="Titre">MES<br><span class="bizot">PROJETS.</span></h1>
                 <p class="projets-intro">De la théorie à la pratique : mes réalisations en informatique, électronique et systèmes connectés.</p>
                 <a class="projets-explorer" href="#realisations">Découvrir mes réalisations ↓</a>
-                <p class="accueil-outils">Bulle interactive</p>
+                <p class="projets-bulle-label">Bulle interactive</p>
             </section>
 
             <!-- 03 — Sélection de projets -->
@@ -45,7 +45,7 @@
                 <h2 id="titre-realisations">De la théorie<br>à la pratique.</h2>
 
                 <!-- Projet personnel : prototype de jeu de course sous Unity. -->
-                <article class="projet projet-principal">
+                <article class="projet projet-principal" id="projet-formule">
                     <div class="projet-visuel visuel-schema">
                     <img src="image/f1_game.png" alt="Capture du prototype de jeu de course développé sous Unity">
                         <span class="visuel-legende">Capture du prototype sous Unity</span>
@@ -69,7 +69,7 @@
                 </article>
 
                 <!-- Projet personnel : une vraie image déjà présente dans le dépôt. -->
-                <article class="projet">
+                <article class="projet" id="projet-portfolio">
                     <div class="projet-visuel">
                         <img src="image/code.png" alt="Code source du portfolio" loading="lazy">
                     </div>
@@ -89,10 +89,10 @@
                 </article>
 
                 <!-- Projet scolaire : illustration de principe, pas une photo du montage. -->
-                <article class="projet projet-alterne">
+                <article class="projet projet-alterne" id="projet-lumivolt">
                     <div class="projet-visuel visuel-schema">
                     <img src="image/Chambre connectée.png" alt="Illustration d'une chambre connectée avec capteurs et actionneurs" loading="lazy">
-                        <span class="visuel-legende">illustration du projet intégré dans une chambre</span>
+                        <span class="visuel-legende">Illustration du projet intégré dans une chambre</span>
                     </div>
                     <div class="projet-texte">
                         <p class="projet-numero">03 / PROJET SCOLAIRE — BAC PRO CIEL</p>
@@ -167,11 +167,11 @@
             <!-- 04 — Formations et habilitations -->
             <section class="formations-section" aria-labelledby="titre-formations">
                 <div class="sectionlabel">
-                    <span>04 — FORMATIONS</span>
+                    <span>03 — FORMATIONS</span>
                     <span>DIPLÔMES &amp; HABILITATIONS</span>
                 </div>
                 <h2 id="titre-formations">Formations,<br>diplômes et habilitations.</h2>
-                <p class="formations-intro">Un espace pour présenter mon parcours de formation, les diplômes préparés, les cours suivis en ligne et les habilitations obtenues.</p>
+                <p class="formations-intro">Je présente ici ma formation actuelle, mon apprentissage en ligne et les habilitations électriques que j’ai obtenues.</p>
 
                 <div class="formations-cartes">
                     <article class="formation-carte">
@@ -182,7 +182,7 @@
                     <article class="formation-carte">
                         <p class="formation-statut">FORMATION EN LIGNE</p>
                         <h3>OpenClassrooms</h3>
-                        <p>Cours suivis, compétences travaillées et certificat de réussite du parcours HTML5 et CSS3 sur
+                        <p>Badge de réussite obtenu après avoir terminé le cours HTML5 et CSS3 sur
                             <a class="open-classrooms" href="https://openclassrooms.com/" target="_blank" rel="noopener noreferrer">OpenClassrooms</a>.</p>
                     </article>
                     <article class="formation-carte">
@@ -196,7 +196,7 @@
                 <div class="parcours-transition">
                     <div class="parcours-transition__texte">
                         <p class="parcours-transition__label">ET APRÈS LA FORMATION ?</p>
-                        <p>Les formations posent les bases de mon parcours. Découvrez les compétences que je développe et mes expériences de terrains.</p>
+                        <p>Les formations posent les bases de mon parcours. Découvrez les compétences que je développe et mes expériences de terrain.</p>
                     </div>
                     <a class="parcours-transition__bouton" href="parcours.html">
                         Découvrir mon parcours
@@ -206,9 +206,16 @@
             </section>
         </main>
 
-        <footer>
-            <span>© 2026 — Arthur Bizot</span>
-            <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
+        <footer class="site-footer">
+            <div class="site-footer__message">
+                <div class="site-footer__label">
+                    <span>04 — CONTACT</span>
+                    <span>INFORMATIQUE &amp; TECHNOLOGIES</span>
+                </div>
+                <h2>Un projet ou<br>une question ?</h2>
+            </div>
+            <a class="site-footer__button" href="contact.html">Me contacter <span aria-hidden="true">↗</span></a>
+            <small>© 2026 — Arthur Bizot · PORTFOLIO PERSONNEL</small>
         </footer>
     </div>
     <!-- Le même script anime la bulle sur toutes les pages. -->

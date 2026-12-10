@@ -107,6 +107,7 @@
     grid-template-columns: 1.2fr 1fr;
     align-items: center;
     gap: clamp(1.5rem,5vw,4rem);
+    scroll-margin-top: 10rem;
     border-top: 1px solid #d2c7da;
     padding: clamp(1.5rem,4vw,3rem) 0;
 }
@@ -337,20 +338,6 @@
     }
 }
 
-/* 04 — Pied de page commun aux pages de contenu */
-
-.projets-page footer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    padding: 1.6rem 7%;
-    background: #2c1a40;
-    color: #d6c6e4;
-    font-size: .75rem;
-}
-
 .projets-page a:focus-visible,
 .projets-page summary:focus-visible {
     outline: 2px solid #AD6BDC;
@@ -442,7 +429,7 @@
     color: #503075;
     font-weight: 700;
 }
-.accueil-outils {
+.projets-bulle-label {
     margin-top: 2.2rem;
     color: #dec8f1;
     font-size: 0.7rem;

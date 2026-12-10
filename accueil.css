@@ -22,12 +22,7 @@
     z-index: 1;
 }
 
- .accueil-outils {
-    color: #dec8f1;
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 0.15em;
-}
+ 
 
 .accueil-hero h1 {
     margin: 1rem 0 1.5rem;
@@ -101,11 +96,6 @@
     background: rgba(255, 255, 255, 0.17);
 }
 
-.accueil-outils {
-    margin-top: 2.2rem;
-    font-size: 0.7rem;
-}
-
 .accueil-visuel {
     margin: 0;
     padding: 0.7rem;
@@ -145,8 +135,7 @@
 }
 
 .accueil-entete-section h2,
-.accueil-suite h2,
-.accueil-footer h2 {
+.accueil-suite h2 {
     margin: 0;
     font-size: clamp(2.4rem, 5vw, 4.7rem);
     letter-spacing: -0.06em;
@@ -250,21 +239,6 @@
 }
 
 /* Pied de page compact, avec accès visible aux coordonnées. */
-.accueil-footer {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: end;
-    gap: 2rem;
-    padding: clamp(3rem, 7vw, 6rem) clamp(1.5rem, 7vw, 7rem) 2rem;
-    background: #1d122e;
-}
-
-.accueil-footer small {
-    grid-column: 1 / -1;
-    color: #c9b7d7;
-    font-size: 0.75rem;
-    letter-spacing: 0.08em;
-}
 
 /* Réorganise les colonnes pour les tablettes et les téléphones. */
 @media (max-width: 900px) {
@@ -359,14 +333,9 @@
         grid-column: auto;
     }
 
-    .accueil-footer {
-        grid-template-columns: 1fr;
-        padding-inline: 1.25rem;
-    }
+    
 
-    .accueil-footer small {
-        grid-column: auto;
-    }
+    
 }
 
 /* Les visiteurs qui réduisent les animations gardent un affichage stable. */
@@ -378,7 +347,6 @@
         transition-duration: 0.01ms !important;
     }
 }
-
 
 /* Contraste du titre sur le fond clair. */
 .accueil-projets h2 {
@@ -498,7 +466,6 @@
     }
 }
 
-
 /* Libellés de section et filets : même présentation que sur les autres pages. */
 .accueil-section-label {
     display: flex;
@@ -527,10 +494,6 @@
 }
 
 .accueil-suite .accueil-section-label {
-    margin-bottom: 0;
-}
-
-.accueil-footer .accueil-section-label {
     margin-bottom: 0;
 }
 
