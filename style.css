@@ -138,7 +138,83 @@ nav li:not(:last-child)::after {
     will-change: transform;
 }
 
-footer {
-    padding: 5em 7%;
-    background-color: #1D122E;
+
+/* Pied de page commun aux quatre pages. */
+.site-footer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    gap: 2rem;
+    padding: clamp(3rem, 7vw, 6rem) clamp(1.5rem, 7vw, 7rem) 2rem;
+    background: #1d122e;
+    color: #f8f4ff;
+}
+
+.site-footer__label {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-bottom: .8rem;
+    border-bottom: 1px solid rgba(255, 255, 255, .35);
+    color: #dec8f1;
+    font: .7rem monospace;
+    letter-spacing: .12em;
+}
+
+.site-footer h2 {
+    margin: 1.5rem 0 0;
+    font-size: clamp(2.4rem, 5vw, 4.7rem);
+    letter-spacing: -.06em;
+    line-height: .98;
+}
+
+.site-footer__button {
+    display: inline-flex;
+    align-items: center;
+    gap: .7rem;
+    padding: .85rem 1.2rem;
+    border: 1px solid rgba(255, 255, 255, .4);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .07);
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color .18s ease, transform .18s ease;
+}
+
+.site-footer__button:hover {
+    transform: translateY(-2px);
+    background: rgba(255, 255, 255, .17);
+}
+
+.site-footer a:focus-visible {
+    outline: 3px solid #e8caff;
+    outline-offset: 4px;
+}
+
+.site-footer small {
+    grid-column: 1 / -1;
+    color: #c9b7d7;
+    font-size: .75rem;
+    letter-spacing: .08em;
+}
+
+@media (max-width: 640px) {
+    .site-footer {
+        grid-template-columns: 1fr;
+        padding-inline: 1.25rem;
+    }
+
+    .site-footer__button {
+        justify-self: start;
+    }
+
+    .site-footer__label {
+        font-size: .62rem;
+        letter-spacing: .06em;
+    }
+
+    .site-footer small {
+        grid-column: auto;
+    }
 }

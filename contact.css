@@ -132,18 +132,6 @@ button:hover {
     color: #66596e;
 }
 
-/* 04 — Pied de page */
-footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-    padding: 1.6rem 7%;
-    background: #2c1a40;
-    color: #d6c6e4;
-    font-size: .75rem;
-}
-
 /* 05 — Adaptation aux écrans étroits (contact uniquement) */
 @media (max-width: 650px) {
     .contact-grid, .field-row {
@@ -310,8 +298,5 @@ footer {
     }
     .contact-page .partie1 .bizot {
         margin-left: 5%;
-    }
-    .contact-page footer {
-        flex-wrap: wrap;
     }
 }
