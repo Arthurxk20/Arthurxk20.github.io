@@ -133,7 +133,7 @@ button:hover {
 }
 
 /* 05 — Adaptation aux écrans étroits (contact uniquement) */
-@media (max-width: 650px) {
+@media (max-width: 760px) {
     .contact-grid, .field-row {
         grid-template-columns: 1fr;
     }
@@ -289,7 +289,7 @@ button:hover {
     }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 760px) {
     .contact-page .partie1 {
         min-height: 45vh;
     }
@@ -298,5 +298,31 @@ button:hover {
     }
     .contact-page .partie1 .bizot {
         margin-left: 5%;
+    }
+}
+
+/* Évite une introduction trop haute et garde le formulaire lisible sur téléphone. */
+@media (max-width: 760px) {
+    .contact-page .partie1 {
+        min-height: auto;
+        padding: 3.5rem 1.25rem 2.5rem;
+    }
+
+    .contact-page .partie1 .Titre {
+        margin-inline: 0;
+        font-size: clamp(2.35rem, 10vw, 4.5rem);
+    }
+
+    .contact-page .contact {
+        padding: 2rem 1.25rem 2.5rem;
+    }
+
+    .contact-page .contact-grid {
+        gap: 1.25rem;
+        margin-top: 1.25rem;
+    }
+
+    .contact-page form button {
+        min-height: 44px;
     }
 }
