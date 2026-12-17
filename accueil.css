@@ -261,7 +261,7 @@
     }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
     .accueil-page .menu {
         grid-template-columns: auto 1fr;
         gap: 0.5rem;
@@ -497,9 +497,40 @@
     margin-bottom: 0;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 760px) {
     .accueil-section-label {
         font-size: 0.62rem;
         letter-spacing: 0.06em;
+    }
+}
+
+/* Mise en page resserrée pour les téléphones. */
+@media (max-width: 760px) {
+    .accueil-hero {
+        gap: 1.4rem;
+        padding: 2.5rem 1.25rem;
+    }
+
+    .accueil-hero h1 {
+        margin: .75rem 0 1rem;
+        font-size: clamp(3rem, 13vw, 4.8rem);
+    }
+
+    .accueil-intro {
+        font-size: 1rem;
+    }
+
+    .accueil-visuel img {
+        aspect-ratio: 1.35;
+    }
+
+    .accueil-projets,
+    .accueil-suite {
+        padding-inline: 1.25rem;
+    }
+
+    .accueil-carte-projet,
+    .accueil-carte-projet img {
+        min-height: 230px;
     }
 }
