@@ -309,7 +309,7 @@
     }
 }
 
-@media (max-width: 650px) {
+@media (max-width: 760px) {
     .parcours-page .menu {
         grid-template-columns: 1fr 1fr;
         gap: .6rem;
@@ -342,4 +342,48 @@
 
 @media (prefers-reduced-motion: reduce) {
     .parcours-page * { transition: none !important; }
+}
+
+/* Réduit les grands espaces et empile les contenus sur téléphone. */
+@media (max-width: 760px) {
+    .parcours-page .partie1 {
+        min-height: auto;
+        padding: 3.75rem 1.25rem 2.5rem;
+    }
+
+    .parcours-page .Titre {
+        margin-inline: 0;
+        font-size: clamp(2.35rem, 10vw, 4.5rem);
+    }
+
+    .parcours-page .Titre .bizot {
+        margin-left: 3%;
+    }
+
+    .parcours-page .parcours-intro {
+        grid-template-columns: 1fr;
+        gap: .8rem;
+    }
+
+    .parcours-page .parcours-intro strong {
+        font-size: 1.1rem;
+    }
+
+    .parcours-page .cv-zone {
+        align-items: flex-start;
+        flex-direction: column;
+        margin-top: 1.25rem;
+    }
+
+    .parcours-page .parcours-section {
+        padding-inline: 1.25rem;
+    }
+
+    .parcours-page .parcours-entete {
+        flex-wrap: wrap;
+    }
+
+    .parcours-page .ambition-visuel {
+        min-height: 12rem;
+    }
 }
